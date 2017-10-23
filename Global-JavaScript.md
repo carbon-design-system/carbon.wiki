@@ -20,54 +20,54 @@ class Accordion extends mixin(createComponent, initComponentBySearch) { ... }
 createComponent establishes the base lifecycle methods for every component, as well as some base initialization configuration. Notably, it sets the element into the component WeakMap storage, as well as houses the core static method of `create` .
 
 *Public Methods added*
-release
+- release
 
 *Static Methods added*
-create
+- create
 
 *Constructor constants*
-this.element
-this.children
-this.options
-this.constructor.components
+- this.element
+- this.children
+- this.options
+- this.constructor.components
 
 **Initialization Mixins:**
 
 ### init components
 All components get initialized through one of three methods - by an event, by a triggering element, or by a selector. There are three accompanying files for each type, all three give an `init` class to the component that consumes it.
 
-init-component-by-event | event
-init-component-by-launcher | triggering element
-init-component-by-search | selector
+- init-component-by-event | event
+- init-component-by-launcher | triggering element
+- init-component-by-search | selector
 
 *Static Methods added*
-init
+- init
 
 *Static Property added*
-forLazyInit
+- forLazyInit
 
 **Event mixins:**
 ### evented-state
 In our components, often time clicking a UI element implies a certain state change. Examples are things like closing menus, opening modals, or changing a page. In our vanilla library, we try to emit CustomEvents for these actions to let the consuming developer respond to them with a callback function.
 
 *Public Methods added*
-changeState
+- changeState
 
 ***Required** Private Methods*
-_changeState
+- _changeState
 
 ### evented-show-hide-state.js
 This one adds hide/show methods to your component and kicks off the change state - you're expected to add in the element that triggers the action, as well as a callback to do something with the state change.
 
 *Public Methods Added*
-show
-hide
+- show
+- hide
 
 ### track-blur.js
 Adds a blur handler to your component - expects a handleBlur method to be added into the consuming component
 
 **Required Public Methods added**
-handleBlur
+- handleBlur
 
 ## Misc functions
 
