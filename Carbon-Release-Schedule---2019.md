@@ -1,0 +1,60 @@
+These are proposed release dates. For each release, there is a release lead and at least one release trainee (who should be the subsequent release lead).
+
+Code freeze for net new work is expected one week prior to full release.
+
+## Carbon v10.5
+
+Release lead - [Josh Black](https://github.com/orgs/carbon-design-system/people/joshblack)
+
+Release trainee - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
+
+* 7/8 - Code freeze 
+* 7/8 to 7/12 - "Endgame" 
+* 7/11 - Release demo 
+* 7/15 - Production deploy 
+
+[Release detail](https://medium.com/carbondesign/carbon-june-ish-preview-9c5843258933)
+
+## August Release
+
+Release lead - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
+
+Release trainee - ???
+
+* 8/19 - Code freeze 
+* 8/19 to 8/23 - "Endgame" 
+* 8/22 - Release demo 
+* 8/26 - Production deploy 
+
+## October Release
+
+Release lead - ???
+
+Release trainee - ???
+
+* 9/30 - Code freeze 
+* 9/30 to 10/4 - "Endgame" 
+* 10/3 - Release demo 
+* 10/7 - Production deploy
+
+## November Release
+
+Release lead - ???
+
+Release trainee - ???
+
+* 11/11 - Code freeze 
+* 11/11 to 11/15 - "Endgame" 
+* 11/14 - Release demo 
+* 11/18 - Production deploy
+
+## New Year Release
+
+Release lead - ???
+
+Release trainee - ???
+
+* 12/16 - Code freeze 
+* 12/16 to 12/20 - "Endgame" 
+* 12/19 - Release demo 
+* 1/6/2020 - Production deploy
