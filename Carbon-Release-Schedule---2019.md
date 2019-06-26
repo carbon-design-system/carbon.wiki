@@ -2,7 +2,7 @@ These are proposed release dates. For each release, there is a release lead and 
 
 Code freeze for net new work is expected one week prior to full release.
 
-## Carbon v10.5
+## Carbon v10.4
 
 Release lead - [Josh Black](https://github.com/orgs/carbon-design-system/people/joshblack)
 
