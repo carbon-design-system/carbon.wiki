@@ -19,7 +19,7 @@ Release trainee - [Josefina Mancilla](https://github.com/orgs/carbon-design-syst
 
 Release lead - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
 
-Release trainee - ???
+Release trainee - [Connor Leech](https://github.com/orgs/carbon-design-system/people/connor-leech)
 
 * 8/19 - Code freeze 
 * 8/19 to 8/23 - "Endgame" 
@@ -28,9 +28,9 @@ Release trainee - ???
 
 ## October Release
 
-Release lead - ???
+Release lead - [Connor Leech](https://github.com/orgs/carbon-design-system/people/connor-leech)
 
-Release trainee - ???
+Release trainee - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
 * 9/30 - Code freeze 
 * 9/30 to 10/4 - "Endgame" 
@@ -39,7 +39,7 @@ Release trainee - ???
 
 ## November Release
 
-Release lead - ???
+Release lead - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
 Release trainee - ???
 
