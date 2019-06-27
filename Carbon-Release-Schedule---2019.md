@@ -12,6 +12,7 @@ Release trainee - [Josefina Mancilla](https://github.com/orgs/carbon-design-syst
 * 7/8 to 7/12 - "Endgame" 
 * 7/11 - Release demo 
 * 7/15 - Production deploy 
+* 7/18 - Publicly announce
 
 [Release detail](https://medium.com/carbondesign/carbon-june-ish-preview-9c5843258933)
 
@@ -24,7 +25,8 @@ Release trainee - [Connor Leech](https://github.com/orgs/carbon-design-system/pe
 * 8/19 - Code freeze 
 * 8/19 to 8/23 - "Endgame" 
 * 8/22 - Release demo 
-* 8/26 - Production deploy 
+* 8/26 - Production deploy
+* 8/28 - Publicly announce 
 
 ## October Release
 
@@ -36,6 +38,7 @@ Release trainee - [Tyler Tate](https://github.com/orgs/carbon-design-system/peop
 * 9/30 to 10/4 - "Endgame" 
 * 10/3 - Release demo 
 * 10/7 - Production deploy
+* 10/9 - Publicly announce
 
 ## November Release
 
@@ -47,6 +50,7 @@ Release trainee - ???
 * 11/11 to 11/15 - "Endgame" 
 * 11/14 - Release demo 
 * 11/18 - Production deploy
+* 11/20 - Publicly announce
 
 ## New Year Release
 
@@ -58,3 +62,4 @@ Release trainee - ???
 * 12/16 to 12/20 - "Endgame" 
 * 12/19 - Release demo 
 * 1/6/2020 - Production deploy
+* 1/8/2020 - Publicly announce
