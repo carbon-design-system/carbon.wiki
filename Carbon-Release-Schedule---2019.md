@@ -6,7 +6,7 @@ Code freeze for net new work is expected one week prior to full release.
 
 Release lead - [Josh Black](https://github.com/orgs/carbon-design-system/people/joshblack)
 
-Release trainee - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377), [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
+Release partners - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377), [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
 * 7/8 to 7/12 - "Endgame" 
 * 7/9 - Code freeze 
@@ -20,7 +20,7 @@ Release trainee - [Josefina Mancilla](https://github.com/orgs/carbon-design-syst
 
 Release lead - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
 
-Release trainee - [Connor Leech](https://github.com/orgs/carbon-design-system/people/connor-leech)
+Release partners - [Connor Leech](https://github.com/orgs/carbon-design-system/people/connor-leech)
 
 * 8/19 - Code freeze 
 * 8/19 to 8/23 - "Endgame" 
@@ -32,7 +32,7 @@ Release trainee - [Connor Leech](https://github.com/orgs/carbon-design-system/pe
 
 Release lead - [Connor Leech](https://github.com/orgs/carbon-design-system/people/connor-leech)
 
-Release trainee - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
+Release partners - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
 * 9/30 - Code freeze 
 * 9/30 to 10/4 - "Endgame" 
@@ -44,7 +44,7 @@ Release trainee - [Tyler Tate](https://github.com/orgs/carbon-design-system/peop
 
 Release lead - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
-Release trainee - ???
+Release partners - ???
 
 * 11/11 - Code freeze 
 * 11/11 to 11/15 - "Endgame" 
@@ -56,7 +56,7 @@ Release trainee - ???
 
 Release lead - ???
 
-Release trainee - ???
+Release partners - ???
 
 * 12/16 - Code freeze 
 * 12/16 to 12/20 - "Endgame" 
