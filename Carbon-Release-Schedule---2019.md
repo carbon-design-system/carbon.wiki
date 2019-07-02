@@ -6,10 +6,10 @@ Code freeze for net new work is expected one week prior to full release.
 
 Release lead - [Josh Black](https://github.com/orgs/carbon-design-system/people/joshblack)
 
-Release trainee - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
+Release trainee - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377), [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
-* 7/8 - Code freeze 
 * 7/8 to 7/12 - "Endgame" 
+* 7/9 - Code freeze 
 * 7/11 - Release demo 
 * 7/15 - Production deploy 
 * 7/18 - Publicly announce
