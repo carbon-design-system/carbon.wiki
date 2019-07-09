@@ -43,6 +43,7 @@ Projects for v10.5 release ranked by importance.
 * Any other clear, high-priority, specifics (defined PRIOR to 7/11)
 * No "general component work"
 * solicit clear "we need this to ship by Think 2020" list of component requests from product teams
+* **React first approach - NO vanilla only work**
 
 6. `IDL site QA and release`
 
