@@ -48,6 +48,8 @@ Projects for v10.5 release ranked by importance.
 * "Definition of done" and clearer metrics demonstrating quality/stability
 
 6. `IDL site QA and release`
+* Bugfixes in site & theme
+* Image gallery component
 
 7. `Theming`
 * Resolve issues with supported themes
@@ -58,3 +60,5 @@ Projects for v10.5 release ranked by importance.
 * ~UI Shell theming~
 
 8. `Move Carbon Website to IKS`
+
+9. Move Carbon website to Gatsby theme
