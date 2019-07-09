@@ -1,0 +1,57 @@
+Projects for v10.5 release ranked by importance.
+
+`Support` is ongoing. Carbon team will work on a maximum of 3 other projects at any one time.
+
+~strikethrough~ text is *not* in scope for v10.5, but is listed as reference for longer term roadmap of these projects.
+
+1. `Icons/Elements Automation`
+* Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
+* Add pictograms as an element type to the library
+* Offer the Elements library throughout the process with caveats before we deprecate the IDL library
+* Update our Carbon Sketch Libraries to refer to the new elements based IDL 
+* ~another iteration of icon component for website(s) based on current jobs to be done.~
+
+2. `Patterns curriculum workshop`
+* Confirm date
+* Repackage Dev Essentials and Design Essentials
+* Must be a *day* workshop, not multiple one-hour sessions
+
+3. `Component specification`
+* Anatomy of a component specification model - including rationale. Considerations below.
+  - [Ref this RFC](https://github.com/carbon-design-system/rfcs/pull/8)
+  - component description
+  - standardized structure
+  - how to automate testing
+  - defining a passing status
+  - clearly outlined WHY and HOW, and what does it mean for user (Medium post)
+  - 3-5 high quality examples
+* ~specs for individual components~
+
+4. `Contribution model and community distinction`
+* Workshop (like GV) - must define scope, problem statements, etc.
+* A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
+
+~*Carbon:* authored, maintained by our team, very unlikely at some point for net new additions, not the likely end state for community created work~ 
+
+~*Community:* Features, Patterns, Net New Components, Guidance, Icons, authored, maintained by everybody else and a perfectly valid/good end state for community created work, cream as determined by community rises to the top~
+* ~An IA that groups all the Community work into a single heading in our LHN~
+  - ~standards for how those Community pieces of work are surfaced - i.e. not W3, but SSO in .com. Cannot have dead link for non-IBMer, but can have password-wall.~
+* ~Some examples~
+
+5. `Component work`
+* Data table sticky header
+* Any other clear, high-priority, specifics (defined PRIOR to 7/11)
+* No "general component work"
+* solicit clear "we need this to ship by Think 2020" list of component requests from product teams
+
+6. `IDL site QA and release`
+
+7. `Theming`
+* Resolve issues with supported themes
+* Support Digital themes
+* ~documentation for themes~
+* ~polish sandbox for public use~
+* ~address overuse of high-contrast moments in product UI~
+* ~UI Shell theming~
+
+8. `Move Carbon Website to IKS`
