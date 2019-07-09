@@ -40,6 +40,7 @@ Projects for v10.5 release ranked by importance.
 
 5. `Component work`
 * Data table sticky header
+* Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
 * Any other clear, high-priority, specifics (defined PRIOR to 7/11)
 * No "general component work"
 * solicit clear "we need this to ship by Think 2020" list of component requests from product teams
