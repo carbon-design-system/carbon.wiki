@@ -28,7 +28,7 @@ Projects for v10.5 release ranked by importance.
 * ~specs for individual components~
 
 4. `Contribution model and community distinction`
-* Workshop (like GV) - must define scope, problem statements, etc.
+* Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc.
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
 
 ~*Carbon:* authored, maintained by our team, very unlikely at some point for net new additions, not the likely end state for community created work~ 
