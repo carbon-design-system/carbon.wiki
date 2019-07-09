@@ -61,4 +61,4 @@ Projects for v10.5 release ranked by importance.
 
 8. `Move Carbon Website to IKS`
 
-9. Move Carbon website to Gatsby theme
+9. `Move Carbon website to Gatsby theme`
