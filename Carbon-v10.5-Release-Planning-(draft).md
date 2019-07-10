@@ -4,7 +4,7 @@ Projects for v10.5 release ranked by importance.
 
 ~strikethrough~ text is *not* in scope for v10.5, but is listed as reference for longer term roadmap of these projects.
 
-**1. `Icons/Elements Automation`**
+### 1. `Icons/Elements Automation`
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
 * Add pictograms as an element type to the library
 * Offer the Elements library throughout the process with caveats before we deprecate the IDL library
@@ -12,12 +12,12 @@ Projects for v10.5 release ranked by importance.
 * Move Carbon website to Gatsby theme to allow for next iteration of icon library component.
 * Icon library component for website(s) based on current jobs to be done.
 
-2. `Patterns curriculum workshop`
+### 2. `Patterns curriculum workshop`
 * Confirm date
 * Repackage Dev Essentials and Design Essentials
 * Must be a *day* workshop, not multiple one-hour sessions
 
-3. `Component specification`
+### 3. `Component specification`
 * Anatomy of a component specification model - including rationale. Considerations below.
   - [Ref this RFC](https://github.com/carbon-design-system/rfcs/pull/8)
   - component description
@@ -28,7 +28,7 @@ Projects for v10.5 release ranked by importance.
   - 3-5 high quality examples
 * ~specs for individual components~
 
-4. `Contribution model and community distinction`
+### 4. `Contribution model and community distinction`
 * Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc.
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
 
@@ -39,7 +39,7 @@ Projects for v10.5 release ranked by importance.
   - ~standards for how those Community pieces of work are surfaced - i.e. not W3, but SSO in .com. Cannot have dead link for non-IBMer, but can have password-wall.~
 * ~Some examples~
 
-5. `Component work`
+### 5. `Component work`
 * Data table sticky header
 * Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
 * Any other clear, high-priority, specifics (defined PRIOR to 7/11)
@@ -49,11 +49,12 @@ Projects for v10.5 release ranked by importance.
 * "Definition of done" and clearer metrics demonstrating quality/stability
 * Updated component display on the website (React, not vanilla)
 
-6. `IDL site QA and release`
+### 6. `IDL site QA and release`
 * Bugfixes in site & theme
 * Image gallery component
+* Content removal/cleanup
 
-7. `Theming`
+### 7. `Theming`
 * Resolve issues with supported themes
 * Support Digital themes
 * ~documentation for themes~
@@ -61,7 +62,7 @@ Projects for v10.5 release ranked by importance.
 * ~address overuse of high-contrast moments in product UI~
 * ~UI Shell theming~
 
-8. `Move Carbon Website to IKS`
+### 8. `Move Carbon Website to IKS`
 
 
 
