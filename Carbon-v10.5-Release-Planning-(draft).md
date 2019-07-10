@@ -4,7 +4,7 @@ Projects for v10.5 release ranked by importance.
 
 ~strikethrough~ text is *not* in scope for v10.5, but is listed as reference for longer term roadmap of these projects.
 
-1. `Icons/Elements Automation`
+**1. `Icons/Elements Automation`**
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
 * Add pictograms as an element type to the library
 * Offer the Elements library throughout the process with caveats before we deprecate the IDL library
