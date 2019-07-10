@@ -9,7 +9,8 @@ Projects for v10.5 release ranked by importance.
 * Add pictograms as an element type to the library
 * Offer the Elements library throughout the process with caveats before we deprecate the IDL library
 * Update our Carbon Sketch Libraries to refer to the new elements based IDL 
-* ~another iteration of icon component for website(s) based on current jobs to be done.~
+* Move Carbon website to Gatsby theme to allow for next iteration of icon library component.
+* Icon library component for website(s) based on current jobs to be done.
 
 2. `Patterns curriculum workshop`
 * Confirm date
@@ -46,6 +47,7 @@ Projects for v10.5 release ranked by importance.
 * solicit clear "we need this to ship by Think 2020" list of component requests from product teams
 * **React first approach - NO vanilla only work**
 * "Definition of done" and clearer metrics demonstrating quality/stability
+* Updated component display on the website (React, not vanilla)
 
 6. `IDL site QA and release`
 * Bugfixes in site & theme
@@ -61,4 +63,6 @@ Projects for v10.5 release ranked by importance.
 
 8. `Move Carbon Website to IKS`
 
-9. `Move Carbon website to Gatsby theme`
+9. `Website 
+
+
