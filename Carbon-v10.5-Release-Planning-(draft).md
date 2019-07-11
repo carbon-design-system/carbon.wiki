@@ -17,7 +17,15 @@ Projects for v10.5 release ranked by importance.
 * Repackage Dev Essentials and Design Essentials
 * Must be a *day* workshop, not multiple one-hour sessions
 
-### 3. `Component specification`
+### 3. `Carbon website IA/content audit`
+* Review BU pattern libraries
+* Understand needs and pain points
+* Comparative analysis of other design systems
+* Content audit of Carbon site
+* Heuristic analysis of Carbon site
+* Exploration of potential IAs
+
+### 4. `Component specification`
 * Anatomy of a component specification model - including rationale. Considerations below.
   - [Ref this RFC](https://github.com/carbon-design-system/rfcs/pull/8)
   - component description
@@ -28,7 +36,7 @@ Projects for v10.5 release ranked by importance.
   - 3-5 high quality examples
 * ~specs for individual components~
 
-### 4. `Contribution model and community distinction`
+### 5. `Contribution model and community distinction`
 * Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc.
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
 
@@ -39,7 +47,7 @@ Projects for v10.5 release ranked by importance.
   - ~standards for how those Community pieces of work are surfaced - i.e. not W3, but SSO in .com. Cannot have dead link for non-IBMer, but can have password-wall.~
 * ~Some examples~
 
-### 5. `Component work`
+### 6. `Component work`
 * Data table sticky header
 * Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
 * Modals - minimum re-evaluate from design perspective
@@ -51,18 +59,10 @@ Projects for v10.5 release ranked by importance.
 * "Definition of done" and clearer metrics demonstrating quality/stability
 * Updated component display on the website (React, not vanilla)
 
-### 6. `IDL site QA and release`
+### 7. `IDL site QA and release`
 * Bugfixes in site & theme
 * Image gallery component
 * Content removal/cleanup
-
-### 7. `Carbon website IA/content audit`
-* Review BU pattern libraries
-* Understand needs and pain points
-* Comparative analysis of other design systems
-* Content audit of Carbon site
-* Heuristic analysis of Carbon site
-* Exploration of potential IAs
 
 ### 8. `Theming`
 * Resolve issues with supported themes
