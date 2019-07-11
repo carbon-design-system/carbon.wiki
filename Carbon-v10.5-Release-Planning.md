@@ -8,23 +8,22 @@ Projects for v10.5 release ranked by importance.
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
 * Add pictograms as an element type to the library
 * Offer the Elements library throughout the process with caveats before we deprecate the IDL library
-* Update our Carbon Sketch Libraries to refer to the new elements based IDL (Lauren, Tyler)
+* Update our Carbon Sketch Libraries to refer to the new elements based IDL 
 * Move Carbon website to Gatsby theme to allow for next iteration of icon library component.
-* Icon library component for website(s) based on current jobs to be done. (Lauren, Tyler)
+* Icon library component for website(s) based on current jobs to be done.
 
 ### 2. `Patterns curriculum workshop`
-* Interns 7/25, ECP ??? (Jeanie, Chris, curriculum materials, Anna, Lauren delivering on the 25th JAn as confederate/proctor)
-* Repackage Dev Essentials (Josefina doing this next week) and Design Essentials
-* Must not multiple one-hour sessions
+* Interns 7/25, ECP ???
+* Repackage Dev Essentials and Design Essentials
+* Must be a *day* workshop, not multiple one-hour sessions
 
-### 3. `Carbon website Content Strategy/content audit`
+### 3. `Carbon website IA/content audit`
 * Review BU pattern libraries
 * Understand needs and pain points
 * Comparative analysis of other design systems
 * Content audit of Carbon site
 * Heuristic analysis of Carbon site
 * Exploration of potential IAs
-* (Jan, Connor, Jeannie, Tyler)
 
 ### 4. `Component specification`
 * Anatomy of a component specification model - including rationale. Considerations below.
@@ -35,11 +34,10 @@ Projects for v10.5 release ranked by importance.
   - defining a passing status
   - clearly outlined WHY and HOW, and what does it mean for user (Medium post)
   - 3-5 high quality examples
-  - Design: Jeannie, Anna
 * ~specs for individual components~
 
 ### 5. `Contribution model and community distinction`
-* Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc. (Chris, Jeannie)
+* Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc.
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
 
 ~*Carbon:* authored, maintained by our team, very unlikely at some point for net new additions, not the likely end state for community created work~ 
@@ -51,13 +49,13 @@ Projects for v10.5 release ranked by importance.
 
 ### 6. `IDL site QA and release`
 * Bugfixes in site & theme
-* Image gallery component 
+* Image gallery component
 * Content removal/cleanup
 
 ### 7. `Component work`
 * Data table sticky header
 * Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
-* Modals - minimum re-evaluate from design perspective (Anna)
+* Modals - minimum re-evaluate from design perspective
 * Date picker - accessibility/feature complete - alternative to current solution
 * (High contrast menus - if not captured in 10.4)
 * No "general component work"
@@ -69,7 +67,7 @@ Projects for v10.5 release ranked by importance.
 ### 8. `Theming`
 * Resolve issues with supported themes
 * Support Digital themes
-* "v9 for v10" theme (Anna)
+* "v9 for v10" theme
 * ~documentation for themes~
 * ~polish sandbox for public use~
 * ~address overuse of high-contrast moments in product UI~
