@@ -17,7 +17,7 @@ Projects for v10.5 release ranked by importance.
 * Repackage Dev Essentials (Josefina doing this next week) and Design Essentials
 * Must not multiple one-hour sessions
 
-### 3. `Carbon website IA/content audit`
+### 3. `Carbon website Content Strategy/content audit`
 * Review BU pattern libraries
 * Understand needs and pain points
 * Comparative analysis of other design systems
@@ -39,7 +39,7 @@ Projects for v10.5 release ranked by importance.
 * ~specs for individual components~
 
 ### 5. `Contribution model and community distinction`
-* Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc.
+* Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc. (Chris, Jeannie)
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
 
 ~*Carbon:* authored, maintained by our team, very unlikely at some point for net new additions, not the likely end state for community created work~ 
@@ -51,13 +51,13 @@ Projects for v10.5 release ranked by importance.
 
 ### 6. `IDL site QA and release`
 * Bugfixes in site & theme
-* Image gallery component
+* Image gallery component 
 * Content removal/cleanup
 
 ### 7. `Component work`
 * Data table sticky header
 * Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
-* Modals - minimum re-evaluate from design perspective
+* Modals - minimum re-evaluate from design perspective (Anna)
 * Date picker - accessibility/feature complete - alternative to current solution
 * (High contrast menus - if not captured in 10.4)
 * No "general component work"
@@ -69,7 +69,7 @@ Projects for v10.5 release ranked by importance.
 ### 8. `Theming`
 * Resolve issues with supported themes
 * Support Digital themes
-* "v9 for v10" theme
+* "v9 for v10" theme (Anna)
 * ~documentation for themes~
 * ~polish sandbox for public use~
 * ~address overuse of high-contrast moments in product UI~
