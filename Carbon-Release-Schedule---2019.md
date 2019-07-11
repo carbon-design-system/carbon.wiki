@@ -16,7 +16,7 @@ Release partners - [Josefina Mancilla](https://github.com/orgs/carbon-design-sys
 
 [Release detail](https://medium.com/carbondesign/carbon-june-ish-preview-9c5843258933)
 
-## August Release
+## Carbon v10.5
 
 Release lead - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
 
