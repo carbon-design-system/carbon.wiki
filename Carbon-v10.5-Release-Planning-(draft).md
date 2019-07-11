@@ -56,6 +56,9 @@ Projects for v10.5 release ranked by importance.
 
 ### 7. `Carbon website IA/content audit`
 * Needs scope
+* Remove duplicate content between DL/Carbon
+* Refactor code pages to use React examples instead of outdated Vanilla
+* Explore giving usage content inline with live component examples
 
 ### 8. `Theming`
 * Resolve issues with supported themes
