@@ -8,16 +8,16 @@ Projects for v10.5 release ranked by importance.
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
 * Add pictograms as an element type to the library
 * Offer the Elements library throughout the process with caveats before we deprecate the IDL library
-* Update our Carbon Sketch Libraries to refer to the new elements based IDL 
+* Update our Carbon Sketch Libraries to refer to the new elements based IDL (Lauren, Tyler)
 * Move Carbon website to Gatsby theme to allow for next iteration of icon library component.
-* Icon library component for website(s) based on current jobs to be done.
+* Icon library component for website(s) based on current jobs to be done. (Lauren, Tyler)
 
 ### 2. `Patterns curriculum workshop`
-* Interns 7/25, ECP ???
-* Repackage Dev Essentials and Design Essentials
-* Must be a *day* workshop, not multiple one-hour sessions
+* Interns 7/25, ECP ??? (Jeanie, Chris, curriculum materials, Anna, Lauren delivering on the 25th JAn as confederate/proctor)
+* Repackage Dev Essentials (Josefina doing this next week) and Design Essentials
+* Must not multiple one-hour sessions
 
-### 3. `Carbon website IA/content audit`
+### 3. `Carbon website IA/content audit`(Jan, Connor, Jeannie, Tyler)
 * Review BU pattern libraries
 * Understand needs and pain points
 * Comparative analysis of other design systems
