@@ -17,13 +17,14 @@ Projects for v10.5 release ranked by importance.
 * Repackage Dev Essentials (Josefina doing this next week) and Design Essentials
 * Must not multiple one-hour sessions
 
-### 3. `Carbon website IA/content audit`(Jan, Connor, Jeannie, Tyler)
+### 3. `Carbon website IA/content audit`
 * Review BU pattern libraries
 * Understand needs and pain points
 * Comparative analysis of other design systems
 * Content audit of Carbon site
 * Heuristic analysis of Carbon site
 * Exploration of potential IAs
+* (Jan, Connor, Jeannie, Tyler)
 
 ### 4. `Component specification`
 * Anatomy of a component specification model - including rationale. Considerations below.
