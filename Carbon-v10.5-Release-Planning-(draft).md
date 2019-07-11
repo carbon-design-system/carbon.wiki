@@ -42,7 +42,9 @@ Projects for v10.5 release ranked by importance.
 ### 5. `Component work`
 * Data table sticky header
 * Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
-* Any other clear, high-priority, specifics (defined PRIOR to 7/11)
+* Modals - minimum re-evaluate from design perspective
+* Date picker - accessibility/feature complete - alternative to current solution
+* (High contrast menus - if not captured in 10.4)
 * No "general component work"
 * solicit clear "we need this to ship by Think 2020" list of component requests from product teams
 * **React first approach - NO vanilla only work**
@@ -56,9 +58,6 @@ Projects for v10.5 release ranked by importance.
 
 ### 7. `Carbon website IA/content audit`
 * Needs scope
-* Remove duplicate content between DL/Carbon
-* Refactor code pages to use React examples instead of outdated Vanilla
-* Explore giving usage content inline with live component examples
 
 ### 8. `Theming`
 * Resolve issues with supported themes
