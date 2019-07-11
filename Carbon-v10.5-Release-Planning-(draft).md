@@ -57,7 +57,12 @@ Projects for v10.5 release ranked by importance.
 * Content removal/cleanup
 
 ### 7. `Carbon website IA/content audit`
-* Needs scope
+* Review BU pattern libraries
+* Understand needs and pain points
+* Comparative analysis of other design systems
+* Content audit of Carbon site
+* Heuristic analysis of Carbon site
+* Exploration of potential IAs
 
 ### 8. `Theming`
 * Resolve issues with supported themes
