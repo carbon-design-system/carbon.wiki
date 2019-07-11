@@ -35,6 +35,7 @@ Projects for v10.5 release ranked by importance.
   - defining a passing status
   - clearly outlined WHY and HOW, and what does it mean for user (Medium post)
   - 3-5 high quality examples
+  - Design: Jeannie, Anna
 * ~specs for individual components~
 
 ### 5. `Contribution model and community distinction`
