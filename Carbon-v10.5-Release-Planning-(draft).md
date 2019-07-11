@@ -67,6 +67,7 @@ Projects for v10.5 release ranked by importance.
 ### 8. `Theming`
 * Resolve issues with supported themes
 * Support Digital themes
+* "v9 for v10" theme
 * ~documentation for themes~
 * ~polish sandbox for public use~
 * ~address overuse of high-contrast moments in product UI~
