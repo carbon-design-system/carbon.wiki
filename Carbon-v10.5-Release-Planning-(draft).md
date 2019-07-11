@@ -13,7 +13,7 @@ Projects for v10.5 release ranked by importance.
 * Icon library component for website(s) based on current jobs to be done.
 
 ### 2. `Patterns curriculum workshop`
-* Confirm date
+* Interns 7/25, ECP ???
 * Repackage Dev Essentials and Design Essentials
 * Must be a *day* workshop, not multiple one-hour sessions
 
