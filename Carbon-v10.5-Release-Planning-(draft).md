@@ -47,7 +47,12 @@ Projects for v10.5 release ranked by importance.
   - ~standards for how those Community pieces of work are surfaced - i.e. not W3, but SSO in .com. Cannot have dead link for non-IBMer, but can have password-wall.~
 * ~Some examples~
 
-### 6. `Component work`
+### 6. `IDL site QA and release`
+* Bugfixes in site & theme
+* Image gallery component
+* Content removal/cleanup
+
+### 7. `Component work`
 * Data table sticky header
 * Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
 * Modals - minimum re-evaluate from design perspective
@@ -58,11 +63,6 @@ Projects for v10.5 release ranked by importance.
 * **React first approach - NO vanilla only work**
 * "Definition of done" and clearer metrics demonstrating quality/stability
 * Updated component display on the website (React, not vanilla)
-
-### 7. `IDL site QA and release`
-* Bugfixes in site & theme
-* Image gallery component
-* Content removal/cleanup
 
 ### 8. `Theming`
 * Resolve issues with supported themes
