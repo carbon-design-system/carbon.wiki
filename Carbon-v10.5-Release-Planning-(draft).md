@@ -54,7 +54,10 @@ Projects for v10.5 release ranked by importance.
 * Image gallery component
 * Content removal/cleanup
 
-### 7. `Theming`
+### 7. `Carbon website IA/content audit`
+* Needs scope
+
+### 8. `Theming`
 * Resolve issues with supported themes
 * Support Digital themes
 * ~documentation for themes~
@@ -62,7 +65,7 @@ Projects for v10.5 release ranked by importance.
 * ~address overuse of high-contrast moments in product UI~
 * ~UI Shell theming~
 
-### 8. `Move Carbon Website to IKS`
+### 9. `Move Carbon Website to IKS`
 
 
 
