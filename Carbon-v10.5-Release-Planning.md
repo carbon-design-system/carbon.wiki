@@ -6,7 +6,7 @@ Projects for v10.5 release ranked by importance.
 
 ### 0. `Support`
 
-* Support is intended to fix things that are _broken_. i.e. bugs
+* Support is intended to fix things that are _broken_. i.e. bugs. This includes triage of these bugs based on their severity and importance.
 * Support does not prioritize;
   - Feature requests
   - Expanded functionality or change request to existing functionality
