@@ -7,12 +7,12 @@ Projects for v10.5 release ranked by importance.
 ### 0. `Support`
 
 * Support is intended to fix things that are _broken_. i.e. bugs. This includes triage of these bugs based on their severity and importance.
+* Support work for 10.5 will include documenting our "Support contract" with users
 * Support does not prioritize;
   - Feature requests
   - Expanded functionality or change request to existing functionality
   - "How to use" Carbon requests
 * Support will provide responses to incoming requests, pull requests, and give information on where these pieces of work will fall within our release roadmap
-* Support work for 10.5 will include documenting our "Support contract" with users
 
 ### 1. `Icons/Elements Automation`
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
