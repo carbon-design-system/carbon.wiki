@@ -14,6 +14,8 @@ Projects for v10.5 release ranked by importance.
   - "How to use" Carbon requests
 * Support will provide responses to incoming requests, pull requests, and give information on where these pieces of work will fall within our release roadmap
 
+* Abbey, Akira, _Tyler_
+
 ### 1. `Icons/Elements Automation`
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
 * Add pictograms as an element type to the library
@@ -22,10 +24,15 @@ Projects for v10.5 release ranked by importance.
 * Move Carbon website to Gatsby theme to allow for next iteration of icon library component.
 * Icon library component for website(s) based on current jobs to be done.
 
+* Lauren, Tyler, Josh, Audrey, Vince, D.A.
+
 ### 2. `Patterns curriculum workshop`
 * Interns 7/25, ECP ???
 * Repackage Dev Essentials and Design Essentials
 * Must be a *day* workshop, not multiple one-hour sessions
+* Ensure workshop presenters have sufficient content for useful coverage of topic
+
+* Chris, Robin, Anna
 
 ### 3. `Carbon website IA/content audit`
 * Review BU pattern libraries
@@ -34,6 +41,8 @@ Projects for v10.5 release ranked by importance.
 * Content audit of Carbon site
 * Heuristic analysis of Carbon site
 * Exploration of potential IAs
+
+* Jan, Connor
 
 ### 4. `Component specification`
 * Anatomy of a component specification model - including rationale. Considerations below.
@@ -46,9 +55,11 @@ Projects for v10.5 release ranked by importance.
   - 3-5 high quality examples
 * ~specs for individual components~
 
+* Matt, _Josh_ (Josh doesn't start until Icon and Support roles for Josh and Matt are complete)
+
 ### 5. `Contribution model and community distinction`
-* Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc.
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
+* Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc.
 
 ~*Carbon:* authored, maintained by our team, very unlikely at some point for net new additions, not the likely end state for community created work~ 
 
@@ -57,10 +68,14 @@ Projects for v10.5 release ranked by importance.
   - ~standards for how those Community pieces of work are surfaced - i.e. not W3, but SSO in .com. Cannot have dead link for non-IBMer, but can have password-wall.~
 * ~Some examples~
 
+* Josefina, Jeannie, Shixie, TJ
+
 ### 6. `IDL site QA and release`
 * Bugfixes in site & theme
 * Image gallery component
 * Content removal/cleanup
+
+* Ale, Andrew, Alison
 
 ### 7. `Component work`
 * Data table sticky header
