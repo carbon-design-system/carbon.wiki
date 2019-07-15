@@ -21,7 +21,7 @@ Projects for v10.5 release ranked by importance.
 ### 1. `Icons/Elements Automation`
 
 #### Squad
-[Lauren](https://github.com/orgs/carbon-design-system/people/laurenmrice), [Tyler]((https://github.com/orgs/carbon-design-system/people/designertyler), [Josh](https://github.com/orgs/carbon-design-system/people/joshblack), [Audrey](https://github.com/orgs/carbon-design-system/people/lovemecomputer), [Vince](https://github.com/orgs/carbon-design-system/people/vpicone), [D.A.](https://github.com/orgs/carbon-design-system/people/dakahn)
+[Lauren](https://github.com/orgs/carbon-design-system/people/laurenmrice), [Tyler](https://github.com/orgs/carbon-design-system/people/designertyler), [Josh](https://github.com/orgs/carbon-design-system/people/joshblack), [Audrey](https://github.com/orgs/carbon-design-system/people/lovemecomputer), [Vince](https://github.com/orgs/carbon-design-system/people/vpicone), [D.A.](https://github.com/orgs/carbon-design-system/people/dakahn)
 
 #### Scope of work
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
