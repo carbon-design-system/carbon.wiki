@@ -7,7 +7,7 @@ Projects for v10.5 release ranked by importance.
 ### 0. `Support`
 
 #### Squad
-[Abbey](https://github.com/orgs/carbon-design-system/people/abbeyhrt), [Akira](https://github.com/orgs/carbon-design-system/people/asudoh), [_Tyler_](https://github.com/orgs/carbon-design-system/people/designertyler)
+[TJ](https://github.com/orgs/carbon-design-system/people/tw15egan), [Akira](https://github.com/orgs/carbon-design-system/people/asudoh), [_Tyler_](https://github.com/orgs/carbon-design-system/people/designertyler)
 
 #### Scope of work
 * Support is intended to fix things that are _broken_. i.e. bugs. This includes triage of these bugs based on their severity and importance.
@@ -74,7 +74,7 @@ Projects for v10.5 release ranked by importance.
 ### 5. `Contribution model and community distinction`
 
 #### Squad
-[Josefina](https://github.com/orgs/carbon-design-system/people/jnm2377), [Jeannie](https://github.com/orgs/carbon-design-system/people/jeanservaas), [Shixie](https://github.com/orgs/carbon-design-system/people/shixiedesign), [TJ](https://github.com/orgs/carbon-design-system/people/tw15egan)
+[Josefina](https://github.com/orgs/carbon-design-system/people/jnm2377), [Jeannie](https://github.com/orgs/carbon-design-system/people/jeanservaas), [Shixie](https://github.com/orgs/carbon-design-system/people/shixiedesign), [Ale](https://github.com/orgs/carbon-design-system/people/aledavila)
 
 #### Scope of work
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
@@ -90,7 +90,7 @@ Projects for v10.5 release ranked by importance.
 ### 6. `IDL site QA and release`
 
 #### Squad
-[Ale](https://github.com/orgs/carbon-design-system/people/aledavila), [Andrew](https://github.com/orgs/carbon-design-system/people/emyarod), [Alison](https://github.com/orgs/carbon-design-system/people/alisonjoseph)
+[Abbey](https://github.com/orgs/carbon-design-system/people/abbeyhrt), [Andrew](https://github.com/orgs/carbon-design-system/people/emyarod), [Alison](https://github.com/orgs/carbon-design-system/people/alisonjoseph)
 
 #### Scope of work
 * Bugfixes in site & theme
