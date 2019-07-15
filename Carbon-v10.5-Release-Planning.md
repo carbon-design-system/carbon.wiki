@@ -34,7 +34,7 @@ Projects for v10.5 release ranked by importance.
 ### 2. `Patterns curriculum workshop`
 
 #### Squad
-Chris, Robin, Anna
+[Chris](https://github.com/orgs/carbon-design-system/people/chrisconnors-ibm), [Robin](https://github.com/orgs/carbon-design-system/people/shinytoyrobots), [Anna](https://github.com/orgs/carbon-design-system/people/aagonzales)
 
 #### Scope of work
 * Interns 7/25, ECP ???
