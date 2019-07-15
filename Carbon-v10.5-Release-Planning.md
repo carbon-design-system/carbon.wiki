@@ -7,7 +7,7 @@ Projects for v10.5 release ranked by importance.
 ### 0. `Support`
 
 #### Squad
-Abbey, Akira, _Tyler_
+[Abbey](https://github.com/orgs/carbon-design-system/people/abbeyhrt), [Akira](https://github.com/orgs/carbon-design-system/people/asudoh), [_Tyler_](https://github.com/orgs/carbon-design-system/people/designertyler)
 
 #### Scope of work
 * Support is intended to fix things that are _broken_. i.e. bugs. This includes triage of these bugs based on their severity and importance.
@@ -21,7 +21,7 @@ Abbey, Akira, _Tyler_
 ### 1. `Icons/Elements Automation`
 
 #### Squad
-Lauren, Tyler, Josh, Audrey, Vince, D.A.
+[Lauren](https://github.com/orgs/carbon-design-system/people/laurenmrice), [Tyler]((https://github.com/orgs/carbon-design-system/people/designertyler), [Josh](https://github.com/orgs/carbon-design-system/people/joshblack), [Audrey](https://github.com/orgs/carbon-design-system/people/lovemecomputer), [Vince](https://github.com/orgs/carbon-design-system/people/vpicone), [D.A.](https://github.com/orgs/carbon-design-system/people/dakahn)
 
 #### Scope of work
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
