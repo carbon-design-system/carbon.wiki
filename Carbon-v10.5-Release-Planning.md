@@ -8,9 +8,9 @@ Projects for v10.5 release ranked by importance.
 
 * Support is intended to fix things that are _broken_. i.e. bugs
 * Support does not prioritize;
-  -- Feature requests
-  -- Expanded functionality or change request to existing functionality
-  -- "How to use" Carbon requests
+  - Feature requests
+  - Expanded functionality or change request to existing functionality
+  - "How to use" Carbon requests
 
 ### 1. `Icons/Elements Automation`
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
