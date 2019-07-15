@@ -45,7 +45,7 @@ Projects for v10.5 release ranked by importance.
 ### 3. `Carbon website IA/content audit`
 
 #### Squad
-Jan, Connor
+[Jan](https://github.com/orgs/carbon-design-system/people/janchild), [Connor](https://github.com/orgs/carbon-design-system/people/connor-leech)
 
 #### Scope of work
 * Review BU pattern libraries
@@ -58,7 +58,7 @@ Jan, Connor
 ### 4. `Component specification`
 
 #### Squad
-Matt, _Josh_ (Josh doesn't start until Icon work is complete)
+[Matt](https://github.com/orgs/carbon-design-system/people/mattrosno), [_Josh_](https://github.com/orgs/carbon-design-system/people/joshblack) (Josh doesn't start until Icon work is complete)
 
 #### Scope of work
 * Anatomy of a component specification model - including rationale. Considerations below.
@@ -74,7 +74,7 @@ Matt, _Josh_ (Josh doesn't start until Icon work is complete)
 ### 5. `Contribution model and community distinction`
 
 #### Squad
-Josefina, Jeannie, Shixie, TJ
+[Josefina](https://github.com/orgs/carbon-design-system/people/jnm2377), [Jeannie](https://github.com/orgs/carbon-design-system/people/jeanservaas), [Shixie](https://github.com/orgs/carbon-design-system/people/shixiedesign), [TJ](https://github.com/orgs/carbon-design-system/people/tw15egan)
 
 #### Scope of work
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
@@ -90,7 +90,7 @@ Josefina, Jeannie, Shixie, TJ
 ### 6. `IDL site QA and release`
 
 #### Squad
-Ale, Andrew, Alison
+[Ale](https://github.com/orgs/carbon-design-system/people/aledavila), [Andrew](https://github.com/orgs/carbon-design-system/people/emyarod), [Alison](https://github.com/orgs/carbon-design-system/people/alisonjoseph)
 
 #### Scope of work
 * Bugfixes in site & theme
