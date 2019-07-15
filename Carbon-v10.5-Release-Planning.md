@@ -4,6 +4,14 @@ Projects for v10.5 release ranked by importance.
 
 ~strikethrough~ text is *not* in scope for v10.5, but is listed as reference for longer term roadmap of these projects.
 
+### 0. `Support`
+
+* Support is intended to fix things that are _broken_. i.e. bugs
+* Support does not prioritize;
+  -- Feature requests
+  -- Expanded functionality or change request to existing functionality
+  -- "How to use" Carbon requests
+
 ### 1. `Icons/Elements Automation`
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
 * Add pictograms as an element type to the library
