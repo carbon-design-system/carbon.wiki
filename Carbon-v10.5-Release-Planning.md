@@ -11,6 +11,8 @@ Projects for v10.5 release ranked by importance.
   - Feature requests
   - Expanded functionality or change request to existing functionality
   - "How to use" Carbon requests
+* Support will provide responses to incoming requests, pull requests, and give information on where these pieces of work will fall within our release roadmap
+* Support work for 10.5 will include documenting our "Support contract" with users
 
 ### 1. `Icons/Elements Automation`
 * Harden symbol handling of the carbon-elements based sketch library to deal with additional elements, edits to existing elements, and removal of elements.
