@@ -1,4 +1,4 @@
-Projects for v10.5 release ranked by importance.
+Projects for August release ranked by importance.
 
 `Support` is ongoing. Carbon team will staff the projects fully for their best delivery, not try to spread out all the team across all the projects!
 
