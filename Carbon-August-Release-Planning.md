@@ -11,7 +11,7 @@ Projects for August release ranked by importance.
 
 #### Scope of work
 * Support is intended to fix things that are _broken_. i.e. bugs. This includes triage of these bugs based on their severity and importance.
-* Support work for 10.5 will include documenting our "Support contract" with users
+* Support work for 10.5 will include documenting our support process, including our contract/promise with users
 * Support does not prioritize;
   - Feature requests
   - Expanded functionality or change request to existing functionality
