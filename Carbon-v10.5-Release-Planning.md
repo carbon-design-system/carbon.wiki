@@ -1,10 +1,10 @@
 Projects for v10.5 release ranked by importance.
 
-`Support` is ongoing. Carbon team will work on a maximum of 3 other projects at any one time.
+`Support` is ongoing. Carbon team will staff the projects fully for their best delivery, not try to spread out all the team across all the projects!
 
 ~strikethrough~ text is *not* in scope for v10.5, but is listed as reference for longer term roadmap of these projects.
 
-### 0. `Support`
+### 0. `Support` (not really a project, but requires dedicated team members)
 
 #### Squad
 [TJ](https://github.com/orgs/carbon-design-system/people/tw15egan), [Akira](https://github.com/orgs/carbon-design-system/people/asudoh), [_Tyler_](https://github.com/orgs/carbon-design-system/people/designertyler)
