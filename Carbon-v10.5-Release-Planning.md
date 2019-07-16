@@ -95,6 +95,7 @@ Projects for v10.5 release ranked by importance.
 #### Scope of work
 * Bugfixes in site & theme
 * Image gallery component
+* Image component enhancements (mobile image option)
 * Content removal/cleanup
 
 ### 7. `Component work`
