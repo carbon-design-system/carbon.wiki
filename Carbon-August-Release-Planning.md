@@ -2,7 +2,7 @@ Projects for August release ranked by importance.
 
 `Support` is ongoing. Carbon team will staff the projects fully for their best delivery, not try to spread out all the team across all the projects!
 
-~strikethrough~ text is *not* in scope for v10.5, but is listed as reference for longer term roadmap of these projects.
+~strikethrough~ text is *not* in scope for the August release, but is listed as reference for longer term roadmap of these projects.
 
 ### 0. `Support` (not really a project, but requires dedicated team members)
 
