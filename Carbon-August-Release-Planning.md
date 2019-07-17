@@ -121,8 +121,5 @@ Projects for August release ranked by importance.
 
 ### 9. `Move Carbon Website to IKS`
 
-### 10. _`Search strategy`_
-* Research and implement a search strategy that can be used across websites (Carbon, Design Language, Brand, Events, AI, Research etc..)
-
 
 
