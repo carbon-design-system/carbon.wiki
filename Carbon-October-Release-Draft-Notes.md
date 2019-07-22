@@ -1,5 +1,10 @@
 Notes and reminders of work to potentially capture in October release cycle.
 
+### `Hacktoberfest`
+
+* Identify and label issues with `Hacktoberfest` label
+* Blog post/article talking about Carbon and Hacktoberfest (last years article https://medium.com/carbondesign/hacktoberfest-with-carbon-95c48943f586)
+
 ### `Component work`
 
 * "Specifying a date in some way" component - (deviate from existing Date Picker UX) Flatpickr alternative? Flatpickr risks? Web component approach? http://airbnb.io/react-dates/
