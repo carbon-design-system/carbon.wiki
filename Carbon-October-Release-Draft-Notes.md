@@ -1,6 +1,6 @@
 Notes and reminders of work to potentially capture in October release cycle.
 
-### `Hacktoberfest`
+### `Hacktoberfest` _deadline of 9/27_
 
 * Identify and label issues with `Hacktoberfest` label
 * Blog post/article talking about Carbon and Hacktoberfest (last years article https://medium.com/carbondesign/hacktoberfest-with-carbon-95c48943f586)
