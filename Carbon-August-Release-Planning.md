@@ -71,7 +71,7 @@ Projects for August release ranked by importance.
   - 3-5 high quality examples
 * ~specs for individual components~
 
-### 5. `Contribution model and community distinction`
+### 5. `Contribution model and community definition`
 
 #### Squad
 [Josefina](https://github.com/orgs/carbon-design-system/people/jnm2377), [Jeannie](https://github.com/orgs/carbon-design-system/people/jeanservaas), [Shixie](https://github.com/orgs/carbon-design-system/people/shixiedesign), [Ale](https://github.com/orgs/carbon-design-system/people/aledavila)
