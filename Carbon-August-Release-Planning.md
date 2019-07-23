@@ -78,6 +78,7 @@ Projects for August release ranked by importance.
 
 #### Scope of work
 * A Definition/protocol of the distinction between Carbon and Community ~which is based on  *authorship and maintainership* vs *quality/nothing*, well articulated and consistently presented.~
+  - Deliverable is a short (1-2 page) document outlining "the world as we wish to see it". Does not need execution specifics yet, it is a strategy/position paper.
 * Workshop (like [GV](http://www.gv.com/sprint/)) - must define scope, problem statements, etc.
 
 ~*Carbon:* authored, maintained by our team, very unlikely at some point for net new additions, not the likely end state for community created work~ 
