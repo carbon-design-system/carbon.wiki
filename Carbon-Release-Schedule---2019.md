@@ -2,7 +2,7 @@ These are proposed release dates. For each release, there is a release lead and 
 
 Code freeze for net new work is expected one week prior to full release.
 
-## Carbon v10.4
+## Carbon July Release
 
 Release lead - [Josh Black](https://github.com/orgs/carbon-design-system/people/joshblack)
 
@@ -16,7 +16,7 @@ Release partners - [Josefina Mancilla](https://github.com/orgs/carbon-design-sys
 
 [Release detail](https://medium.com/carbondesign/carbon-june-ish-preview-9c5843258933)
 
-## Carbon v10.5
+## Carbon August Release
 
 Release lead - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
 
@@ -28,7 +28,7 @@ Release partners - [Connor Leech](https://github.com/orgs/carbon-design-system/p
 * 8/26 - Production deploy
 * 8/28 - Publicly announce 
 
-## October Release
+## Carbon October Release
 
 Release lead - [Connor Leech](https://github.com/orgs/carbon-design-system/people/connor-leech)
 
