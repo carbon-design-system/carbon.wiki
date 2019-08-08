@@ -2,7 +2,7 @@ Notes and reminders of work to potentially capture in October release cycle.
 
 ### `Accessibility, WCAG 2.1`
 
-* need to define
+* need to define scope/deliverables
 
 ### `Charts on the website`
 
