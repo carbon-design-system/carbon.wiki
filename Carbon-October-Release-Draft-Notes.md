@@ -6,7 +6,16 @@ _deadline of 9/27_
 * Blog post/article talking about Carbon and Hacktoberfest (last years article https://medium.com/carbondesign/hacktoberfest-with-carbon-95c48943f586)
 
 ### `Component work`
-
+* Data table sticky header
+* Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
+* Modals - minimum re-evaluate from design perspective
+* Date picker - accessibility/feature complete - alternative to current solution
+* (High contrast menus - if not captured in 10.4)
+* No "general component work"
+* solicit clear "we need this to ship by Think 2020" list of component requests from product teams
+* React first approach - NO vanilla only work
+* "Definition of done" and clearer metrics demonstrating quality/stability
+* Updated component display on the website (React, not vanilla)
 * "Specifying a date in some way" component - (deviate from existing Date Picker UX) Flatpickr alternative? Flatpickr risks? Web component approach? http://airbnb.io/react-dates/
 
 ### `Website Search strategy`
