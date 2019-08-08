@@ -1,5 +1,13 @@
 Notes and reminders of work to potentially capture in October release cycle.
 
+### `Charts on the website`
+
+* Does not have to be _coded_, but should provide existing design and guidance
+
+### `AR/VR design on the website`
+
+* Does not have to be _coded_, but should provide existing design and guidance
+
 ### `Hacktoberfest` 
 _deadline of 9/27_
 * Identify and label issues with `Hacktoberfest` label
