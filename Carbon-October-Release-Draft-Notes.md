@@ -15,3 +15,4 @@ _deadline of 9/27_
 ### `Status/Approval for Prototypes/In Progress/Production-ready work`
 * Define our terms - for Carbon core work (to parallel tiers of community work).
 * Add barriers to approval to showing things on the site, even when they're incomplete, and be clear about their use cases.
+* Clearer documentation around everything.
