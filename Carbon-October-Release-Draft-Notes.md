@@ -1,5 +1,9 @@
 Notes and reminders of work to potentially capture in October release cycle.
 
+### `Accessibility, WCAG 2.1`
+
+* need to define
+
 ### `Charts on the website`
 
 * Does not have to be _coded_, but should provide existing design and guidance
