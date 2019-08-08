@@ -35,3 +35,14 @@ _deadline of 9/27_
 * Clearer documentation around everything.
 * How to retire old work / bad work?
 * Expectation setting.
+
+### `Theming`
+* Resolve issues with supported themes
+* Support Digital themes
+* "v9 for v10" theme
+* ~documentation for themes~
+* ~polish sandbox for public use~
+* ~address overuse of high-contrast moments in product UI~
+* ~UI Shell theming~
+
+### `Move Carbon Website to IKS`
