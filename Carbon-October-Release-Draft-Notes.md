@@ -4,6 +4,10 @@ Notes and reminders of work to potentially capture in October release cycle.
 
 * need to define scope/deliverables
 
+### `Elements`
+
+* need more documentation on the website (need to define this)
+
 ### `Charts on the website`
 
 * Does not have to be _coded_, but should provide existing design and guidance
