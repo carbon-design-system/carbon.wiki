@@ -11,6 +11,7 @@ Notes and reminders of work to potentially capture in October release cycle.
 - Accessibility documentation 📚 
   - Per component
   - Patterns (forms, navigation, etc)
+  - In Storybook
 - [IBMa Carbon Copy birthday cake blocking issues](https://github.com/carbon-design-system/carbon/milestone/17)
 - Testing 📋 
   - [~~defining our manual/AAT testing strategy~~](https://www.w3.org/TR/act-rules-format/)
