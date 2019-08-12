@@ -1,8 +1,28 @@
 Notes and reminders of work to potentially capture in October release cycle.
 
-### `Accessibility, WCAG 2.1`
+### `Accessibility`
 
-* need to define scope/deliverables
+- 2.1 compliance planning 🌳 
+  - Focus styles
+  - Color palette
+  - Non-text contrast
+  - Evaluate a11y efficacy of 3rd party libraries
+  - How have other Design systems updated?
+- Accessibility documentation 📚 
+  - Per component
+  - Patterns (forms, navigation, etc)
+- [IBMa Carbon Copy birthday cake blocking issues](https://github.com/carbon-design-system/carbon/milestone/17)
+- testing 📋 
+  - [~~defining our manual/AAT testing strategy~~](https://www.w3.org/TR/act-rules-format/)
+  - How do we report our accessibility issues to our users?
+- Tooling/helpers/mixins 🛠 
+  - Focus style helpers
+  - Accessibility Announcer component for `aria-live` regions
+  - Visually hidden helpers (assistive vs hidden visually)
+  - Layout helpers
+  - Dev time accessibility warnings
+  - Screen reader accessible code-snippet
+- A11y Hackathon planning 🎉 
 
 ### `Elements`
 
