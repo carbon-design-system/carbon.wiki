@@ -20,8 +20,8 @@ Notes and reminders of work to potentially capture in October release cycle.
   - Focus style helpers
   - Accessibility Announcer component for `aria-live` regions
   - Visually hidden helpers (assistive vs hidden visually)
-  - Layout helpers
-  - Dev time accessibility warnings
+  - Layout helper
+  - "Dev time" accessibility warnings
   - Screen reader accessible code-snippet
 - A11y Hackathon planning 🎉 
 
