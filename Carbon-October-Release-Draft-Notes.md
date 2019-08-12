@@ -12,9 +12,10 @@ Notes and reminders of work to potentially capture in October release cycle.
   - Per component
   - Patterns (forms, navigation, etc)
 - [IBMa Carbon Copy birthday cake blocking issues](https://github.com/carbon-design-system/carbon/milestone/17)
-- testing 📋 
+- Testing 📋 
   - [~~defining our manual/AAT testing strategy~~](https://www.w3.org/TR/act-rules-format/)
   - How do we report our accessibility issues to our users?
+  - AAT strategy
 - Tooling/helpers/mixins 🛠 
   - Focus style helpers
   - Accessibility Announcer component for `aria-live` regions
