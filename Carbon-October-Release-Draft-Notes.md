@@ -26,6 +26,13 @@ Notes and reminders of work to potentially capture in October release cycle.
   - Screen reader accessible code-snippet
 - A11y Hackathon planning 🎉 
 
+### `Carbon website content audit and strategy, part 2`
+With initial audits in hand, moving in to phase 2:
+* Comparative analysis of other design systems. Outcome is a list of best practices as well as things to avoid.
+* Create standardized content templates of content needed (topics, images) for components and patterns.
+* IA further ideation and testing
+* Page-level layout explorations
+
 ### `Elements`
 
 * need more documentation on the website (need to define this)
