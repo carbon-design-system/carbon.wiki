@@ -63,12 +63,12 @@ _deadline of 9/27_
 * Updated component display on the website (React, not vanilla)
 * "Specifying a date in some way" component - (deviate from existing Date Picker UX) Flatpickr alternative? Flatpickr risks? Web component approach? http://airbnb.io/react-dates/
 
-### `Mike/Website support`
-_Should this be part of general support project/team?_
-_need to define specifics_
-* We need a dev fulltime to support Brand/Mike/Russell website issues/bugs/enhancements.
+### `Brand team priorities`
+
+* We need a dev fulltime to support Brand/Mike/Russell website issues/bugs/enhancements. _Should this be part of general support project/team?_
 * Need the ability to control table column width on websites
 * Spacing adjustments for all websites (spacing audit continuation)
+* Video player -- should this live in Core Carbon or Digital?
 
 ### `Website Search strategy`
 * Need to determine a Search strategy for all websites (Carbon, Design Language, Brand, Research, AI etc)
