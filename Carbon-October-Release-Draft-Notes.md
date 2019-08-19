@@ -72,6 +72,7 @@ _deadline of 9/27_
 
 ### `Website Search strategy`
 * Need to determine a Search strategy for all websites (Carbon, Design Language, Brand, Research, AI etc)
+* Vince already has a working demo of a search, need to work with design for a design spec.
 
 ### `Status/Approval for Prototypes/In Progress/Production-ready work`
 * Define our terms - for Carbon core work (to parallel tiers of community work).
