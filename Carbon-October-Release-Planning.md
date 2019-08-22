@@ -125,7 +125,6 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 - Axure tool page up on site (Connor)
 - Charts pages up on site (Shixie, content via Connor, illustration via Jeannie, dev via ___)
 - Comparative site audits (Jillian)
-- Product gallery (Jeannie)
 - Layout guidance about grid (Jeannie, dev via ___)
 - Theme switcher component display window (maybe variant switches) (Anna leads, Lauren support)
 - Patterns status overview (cupcake version) (Tyler)
