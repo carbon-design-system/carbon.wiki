@@ -8,8 +8,8 @@ Projects for October release **grouped by primary discipline**, ranked by import
 
 #### Squad
 
-- 1 Dev
-- 1 Design
+- 1 dev
+- 1 design
 
 #### Scope of work
 
@@ -90,7 +90,7 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 #### Squad
 
 - Alison (lead)
-- 1 Dev
+- 1 dev
 
 #### Scope of work
 
