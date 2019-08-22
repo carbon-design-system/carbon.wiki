@@ -8,18 +8,18 @@ Projects for October release **grouped by primary discipline**, ranked by import
 
 #### Squad
 
-* 1 Dev
-* 1 Design
+- 1 Dev
+- 1 Design
 
 #### Scope of work
 
-* Support is intended to fix things that are _broken_, i.e. bugs. This includes triage of these bugs based on their severity and importance.
-* Outcome: audit of inbound questions identifying opportunities for better documentation.
-* Support does not prioritize;
+- Support is intended to fix things that are _broken_, i.e. bugs. This includes triage of these bugs based on their severity and importance.
+- Outcome: audit of inbound questions identifying opportunities for better documentation.
+- Support does not prioritize;
   - Feature requests
   - Expanded functionality or change request to existing functionality
   - "How to use" Carbon requests
-* Support will provide responses to incoming requests, pull requests, and give information on where these pieces of work will fall within our release roadmap
+- Support will provide responses to incoming requests, pull requests, and give information on where these pieces of work will fall within our release roadmap
 
 # Development-driven projects
 
@@ -27,7 +27,7 @@ Projects for October release **grouped by primary discipline**, ranked by import
 
 #### Squad
 
-* TBD
+- TBD
 
 #### Scope of work
 
@@ -51,8 +51,8 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 
 #### Squad
 
-* DA (lead)
-* TBD
+- D.A. (lead)
+- TBD
 
 #### Scope of work
 
@@ -82,6 +82,78 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
   - ~Screen reader accessible code-snippet~
 - ~A11y Hackathon planning 🎉~
 
+### 3. `Brand`
+
+#### Squad
+
+- Alison (lead)
+- 1 Dev
+
+#### Scope of work
+
+- Website issues/bugs/enhancements
+- Ability to control table column width on websites
+- Spacing adjustments for all websites (spacing audit continuation)
+- IDL
+  - Homepage card mobile ordering
+- Video
+  - Can't use Vimeo/YouTube etc. on websites, does not work in China, a11y concerns
+  - Talk to Conrad about designs/technical requirements
+  - Determine where does this live: core Carbon? Digital? 
+
 # Content/design-driven projects
 
+### 1. `Website`
 
+#### Squad
+
+- Anna
+- Connor
+- Lauren
+- Jan
+- Jeannie
+- Jillian
+- Shixie
+- Tyler
+- **1 dev needed to assist charts pages, grid examples**
+
+#### Scope of work
+
+- Content website content audit and strategy (Jan)
+- Triage Patterns by quality and importance (Jan plus Jeannie)
+- Cloud Integrations Patterns up on site (Connor)
+- Axure tool page up on site (Connor)
+- Charts pages up on site (Shixie, content via Connor, illustration via Jeannie, dev via ___)
+- Comparative site audits (Jillian)
+- Product gallery (Jeannie)
+- Layout guidance about grid (Jeannie, dev via ___)
+- Theme switcher component display window (maybe variant switches) (Anna leads, Lauren support)
+- Patterns status overview (cupcake version) (Tyler)
+
+### 2. `Tooling`
+
+#### Squad
+
+- Anna
+- Lauren
+- Shixie
+
+#### Scope of work
+
+- Palette updates (Shixie)
+- IDL kit
+  - Completion / clean-up of any bugs from plugin (Lauren leads, Anna support)
+- Carbon kit get library swap from the new IDL and library kits (Lauren leads, Anna support)
+
+### 3. `Components`
+
+#### Squad
+
+- Anna
+- Lauren
+
+#### Scope of work
+
+- Feature enhancements (Lauren leads, Anna support)
+  - Determine priority
+  - Spec'ing
