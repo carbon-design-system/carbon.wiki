@@ -21,9 +21,31 @@ Projects for October release **grouped by primary discipline**, ranked by import
   - "How to use" Carbon requests
 * Support will provide responses to incoming requests, pull requests, and give information on where these pieces of work will fall within our release roadmap
 
-# Development team
+# Development-driven projects
 
-### 1. `Accessibility`
+### 1. `Theming`
+
+#### Squad
+
+* TBD
+
+#### Scope of work
+
+An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3705), prototype theming approaches (CSS custom properties, Sass zones, Sass component tokens) to determine theming technical strategy which could include:
+
+- Consolidate theming Sass map
+- Create component entrypoint public mixins
+- Isolate component functions, mixins, variables,
+- Use CSS variables
+- Create new icon tokens
+- Create new shape tokens
+- Emit CSS variables in build
+- Update GitHub documentation
+- Update website documentation
+- ~Blog about new theming capabilities~
+- ~Update theme sandbox / merge theme sandbox into website~
+
+### 2. `Accessibility`
 
 #### Squad
 
@@ -58,7 +80,7 @@ Projects for October release **grouped by primary discipline**, ranked by import
   - ~Screen reader accessible code-snippet~
 - ~A11y Hackathon planning 🎉~
 
-# Content and design team
+# Content/design-driven projects
 
 ### `Carbon website content audit and strategy, part 2`
 With initial audits in hand, moving in to phase 2:
