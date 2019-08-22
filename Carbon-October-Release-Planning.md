@@ -44,8 +44,8 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 - Update website documentation
 - ~Blog about new theming capabilities~
 - ~Update theme sandbox / merge theme sandbox into website~
-* ~Address overuse of high-contrast moments in product UI~
-* ~UI Shell theming~
+- ~Address overuse of high-contrast moments in product UI~
+- ~UI Shell theming~
 
 ### 2. `Accessibility`
 
