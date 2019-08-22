@@ -14,7 +14,7 @@ Projects for October release **grouped by primary discipline**, ranked by import
 #### Scope of work
 
 - Support is intended to fix things that are _broken_, i.e. bugs. This includes triage of these bugs based on their severity and importance.
-- Outcome: audit of inbound questions identifying opportunities for better documentation.
+- **Outcome: audit of inbound questions identifying opportunities for better documentation.**
 - Support does not prioritize;
   - Feature requests
   - Expanded functionality or change request to existing functionality
@@ -27,7 +27,9 @@ Projects for October release **grouped by primary discipline**, ranked by import
 
 #### Squad
 
-- TBD
+- Josh (lead)
+- Many devs
+- 1 designer (consult)
 
 #### Scope of work
 
@@ -52,7 +54,8 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 #### Squad
 
 - D.A. (lead)
-- TBD
+- Many devs
+- 1 designer (visual and UX review with IBMa)
 
 #### Scope of work
 
