@@ -128,7 +128,7 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 - Cloud Integrations Patterns up on site (Connor)
 - Axure tool page up on site (Connor)
 - Charts pages up on site (Shixie, content via Connor, illustration via Jeannie, dev via ___)
-- Comparative site audits (Jillian)
+- Comparative usage guidance audits (Jillian)
 - Layout guidance about grid (Jeannie, dev via ___)
 - Theme switcher component display window (maybe variant switches) (Anna leads, Lauren support)
 
