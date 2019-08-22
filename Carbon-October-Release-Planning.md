@@ -1,30 +1,64 @@
-Notes and reminders of work to potentially capture in October release cycle.
+Projects for October release **grouped by primary discipline**, ranked by importance.
 
-### `Accessibility`
+`Support` is ongoing. Carbon team will staff the projects fully for their best delivery, not try to spread out all the team across all the projects!
 
-- 2.1 compliance planning 🌳 
-  - Focus styles
-  - Color palette
-  - Non-text contrast
-  - Evaluate a11y efficacy of 3rd party libraries
-  - How have other Design systems updated?
-- Accessibility documentation 📚 
+~Strikethrough~ text is *not* in scope for the October release, but is listed as reference for longer term roadmap of these projects.
+
+### 1. `Support`
+
+#### Squad
+
+* 1 Dev
+* 1 Design
+
+#### Scope of work
+
+* Support is intended to fix things that are _broken_, i.e. bugs. This includes triage of these bugs based on their severity and importance.
+* Outcome: audit of inbound questions identifying opportunities for better documentation.
+* Support does not prioritize;
+  - Feature requests
+  - Expanded functionality or change request to existing functionality
+  - "How to use" Carbon requests
+* Support will provide responses to incoming requests, pull requests, and give information on where these pieces of work will fall within our release roadmap
+
+# Development team
+
+### 1. `Accessibility`
+
+#### Squad
+
+* DA (lead)
+* TBD
+
+#### Scope of work
+
+- 2.0 violations ❌
+  - ~30 identified violations that also make progress towards 2.1 compliance
+- ~2.1 compliance planning 🌳~
+  - ~Focus styles~
+  - ~Color palette~
+  - ~Non-text contrast~
+  - ~Evaluate a11y efficacy of 3rd party libraries~
+  - ~How have other Design systems updated?~
+- Accessibility documentation 📚
   - Per component
-  - Patterns (forms, navigation, etc)
-  - In Storybook
-- [IBMa Carbon Copy birthday cake blocking issues](https://github.com/carbon-design-system/carbon/milestone/17)
-- Testing 📋 
-  - [~~defining our manual/AAT testing strategy~~](https://www.w3.org/TR/act-rules-format/)
+  - ~Patterns (forms, navigation, etc)~
+  - ~In Storybook~
+- ~[IBMa Carbon Copy birthday cake blocking issues](https://github.com/carbon-design-system/carbon/milestone/17) 🎂~
+- ~Testing 📋~
+  - ~[Defining our manual/AAT testing strategy](https://www.w3.org/TR/act-rules-format/)~
   - How do we report our accessibility issues to our users?
-  - AAT strategy
-- Tooling/helpers/mixins 🛠 
-  - Focus style helpers
-  - Accessibility Announcer component for `aria-live` regions
-  - Visually hidden helpers (assistive vs hidden visually)
-  - Layout helper
-  - "Dev time" accessibility warnings
-  - Screen reader accessible code-snippet
-- A11y Hackathon planning 🎉 
+  - ~AAT strategy~
+- ~Tooling/helpers/mixins 🛠~
+  - ~Focus style helpers~
+  - ~Accessibility Announcer component for `aria-live` regions~
+  - ~Visually hidden helpers (assistive vs hidden visually)~
+  - ~Layout helper~
+  - ~"Dev time" accessibility warnings~
+  - ~Screen reader accessible code-snippet~
+- ~A11y Hackathon planning 🎉~
+
+# Content and design team
 
 ### `Carbon website content audit and strategy, part 2`
 With initial audits in hand, moving in to phase 2:
