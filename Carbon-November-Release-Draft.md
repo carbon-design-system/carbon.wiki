@@ -1,3 +1,7 @@
+- Adoption blockers (**need documented examples**)
+  - DND file uploader
+  - Data table sticky header
+
 ### `Carbon website content audit and strategy, part 2`
 
 With initial audits in hand, moving in to phase 2:
