@@ -15,7 +15,7 @@ Projects for October release **grouped by primary discipline**, ranked by import
 
 - Support is intended to fix things that are _broken_, i.e. bugs. This includes triage of these bugs based on their severity and importance.
 - **Outcome: audit of inbound questions identifying opportunities for better documentation.**
-- Support does not prioritize;
+- Support does not prioritize:
   - Feature requests
   - Expanded functionality or change request to existing functionality
   - "How to use" Carbon requests
