@@ -4,6 +4,28 @@ Projects for October release **grouped by primary discipline**, ranked by import
 
 ~Strikethrough~ text is *not* in scope for the October release, but is listed as reference for longer term roadmap of these projects.
 
+### 0. `Carryover`
+
+- Pictograms (tooling, website)
+- Icon sticky search
+- Adoption blockers (**need documented examples**)
+  - DND file uploader
+  - Data table sticky header
+
+### 1. `Community contribution`
+
+#### Squad
+
+- Chris (lead)
+- Jeannie, Ale, Josefina, Josh
+
+#### Scope of work
+
+- Frontload alignment while CC in town
+- Interviews throughout release
+- Operational CLA (done done)
+- Alignment, validation, technical point of view, but no action
+
 ### 1. `Support`
 
 #### Squad
@@ -44,10 +66,10 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 - Emit CSS variables in build
 - Update GitHub documentation
 - Update website documentation
+- UI Shell theming (maybe, check with dotcom team)
 - ~Blog about new theming capabilities~
 - ~Update theme sandbox / merge theme sandbox into website~
 - ~Address overuse of high-contrast moments in product UI~
-- ~UI Shell theming~
 
 ### 2. `Accessibility`
 
@@ -126,11 +148,11 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 - Triage Patterns by quality and importance (Tyler, Jan, Jeannie)
 - Patterns status overview (cupcake version) (Tyler)
 - Cloud Integrations Patterns up on site (Connor)
-- Axure tool page up on site (Connor)
+- ~Axure tool page up on site (Connor)~
 - Charts pages up on site (Shixie, content via Connor, illustration via Jeannie, dev via ___)
 - Comparative usage guidance audits (Jillian)
 - Layout guidance about grid (Jeannie, dev via ___)
-- Theme switcher component display window (maybe variant switches) (Anna leads, Lauren support)
+- Theme switcher component display window (maybe variant switches) (dev effort defererd) (Anna leads, Lauren support)
 
 ### 2. `Tooling`
 
