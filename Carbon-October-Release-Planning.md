@@ -123,14 +123,14 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 #### Scope of work
 
 - Content website content audit and strategy (Jan)
-- Triage Patterns by quality and importance (Jan plus Jeannie)
+- Triage Patterns by quality and importance (Tyler, Jan, Jeannie)
+- Patterns status overview (cupcake version) (Tyler)
 - Cloud Integrations Patterns up on site (Connor)
 - Axure tool page up on site (Connor)
 - Charts pages up on site (Shixie, content via Connor, illustration via Jeannie, dev via ___)
 - Comparative site audits (Jillian)
 - Layout guidance about grid (Jeannie, dev via ___)
 - Theme switcher component display window (maybe variant switches) (Anna leads, Lauren support)
-- Patterns status overview (cupcake version) (Tyler)
 
 ### 2. `Tooling`
 
