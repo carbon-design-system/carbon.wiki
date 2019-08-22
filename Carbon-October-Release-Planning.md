@@ -4,14 +4,6 @@ Projects for October release **grouped by primary discipline**, ranked by import
 
 ~Strikethrough~ text is *not* in scope for the October release, but is listed as reference for longer term roadmap of these projects.
 
-### 0. `Carryover`
-
-- Pictograms (tooling, website)
-- Icon sticky search
-- Adoption blockers (**need documented examples**)
-  - DND file uploader
-  - Data table sticky header
-
 ### 1. `Community contribution`
 
 #### Squad
@@ -124,7 +116,10 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 - Video
   - Can't use Vimeo/YouTube etc. on websites, does not work in China, a11y concerns
   - Talk to Conrad about designs/technical requirements
-  - Determine where does this live: core Carbon? Digital? 
+  - Determine where does this live: core Carbon? Digital?
+- Pictograms
+  - Tooling
+  - Website
 
 # Content/design-driven projects
 
