@@ -164,7 +164,7 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
   - Completion / clean-up of any bugs from plugin (Lauren, Anna)
   - Add pictograms when ready from dev
 
-- Carbon kit get library swap from the new IDL and library kits (Lauren leads, Anna support)
+- Carbon kit get library swap from the new IDL and library kits (Lauren leads, Anna support)(Jillian to learn structure of kits)
 
 ### 3. `Components`
 
