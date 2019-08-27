@@ -162,6 +162,8 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 - Palette updates (Shixie)
 - IDL kit
   - Completion / clean-up of any bugs from plugin (Lauren, Anna)
+  - Add pictograms when ready from dev
+
 - Carbon kit get library swap from the new IDL and library kits (Lauren leads, Anna support)
 
 ### 3. `Components`
