@@ -99,12 +99,11 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
   - ~Screen reader accessible code-snippet~
 - ~A11y Hackathon planning 🎉~
 
-### 3. `Brand`
+### 3. `Brand/Website`
 
 #### Squad
 
-- Alison (lead)
-- **1 dev**
+- **2 devs**
 
 #### Scope of work
 
@@ -120,6 +119,11 @@ An extension of [RFC 3705](https://github.com/carbon-design-system/carbon/pull/3
 - Pictograms
   - Tooling
   - Website
+- Search
+  - Implement search other than Aloglia that will work across any of our websites.
+- Display content only if behind IBM firewall/login
+  - Research how to have internal-only content on the Carbon website
+  - Research how to pull content from internal/enterprise repo or package
 
 # Content/design-driven projects
 
