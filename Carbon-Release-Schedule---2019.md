@@ -20,7 +20,7 @@ Release partners - [Josefina Mancilla](https://github.com/orgs/carbon-design-sys
 
 Release lead - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
 
-Release partners - [Connor Leech](https://github.com/orgs/carbon-design-system/people/connor-leech)
+Release partners - [Josh Black](https://github.com/orgs/carbon-design-system/people/joshblack)
 
 * 8/19 - Code freeze 
 * 8/19 to 8/23 - "Endgame" 
@@ -30,9 +30,9 @@ Release partners - [Connor Leech](https://github.com/orgs/carbon-design-system/p
 
 ## Carbon October Release
 
-Release lead - [Connor Leech](https://github.com/orgs/carbon-design-system/people/connor-leech)
+Release lead - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
-Release partners - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
+Release partners - [Josefina Mancilla](https://github.com/orgs/carbon-design-system/people/jnm2377)
 
 * 9/30 - Code freeze 
 * 9/30 to 10/4 - "Endgame" 
@@ -42,9 +42,9 @@ Release partners - [Tyler Tate](https://github.com/orgs/carbon-design-system/peo
 
 ## November Release
 
-Release lead - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
+Release lead - ???
 
-Release partners - ???
+Release partners - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
 * 11/11 - Code freeze 
 * 11/11 to 11/15 - "Endgame" 
