@@ -1,8 +1,9 @@
 
 ### Releases
 View our [[Carbon Release Schedule   2019]] or one of our current releases:
-* In progress: [[Carbon August Release Planning]]
-* Planning: [[Carbon October Release Planning]]
+* Done: [[Carbon August Release Planning]]
+* In progress: [[Carbon October Release Planning]]
+* Future planning : [[Carbon November Release Planning]]
 
 View [all open projects](https://github.com/orgs/carbon-design-system/projects?query=is%3Aopen+sort%3Aupdated-desc).
 
