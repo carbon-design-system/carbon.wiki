@@ -1,7 +1,7 @@
 
 ### Releases
 View our [[Carbon Release Schedule   2019]] or one of our current releases:
-* Done: [[Carbon August Release Planning]]
+* ~[[Carbon August Release Planning]]~
 * In progress: [[Carbon October Release Planning]]
 * Future planning : [[Carbon November Release Draft]]
 
