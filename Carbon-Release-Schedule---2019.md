@@ -1,6 +1,15 @@
-These are proposed release dates. For each release, there is a release lead and at least one release trainee (who should be the subsequent release lead).
+These are proposed release dates. For each release, there is a release lead and at two release assistants (who will subsequently lead). Each release team should have at least one designer.
 
-Code freeze for net new work is expected one week prior to full release.
+## Release team rotation 
+
+|  | Leader        | Sidekick 1    | Sidekick 2    |
+| ---------- | ------------- | ------------- | ------------- |
+| July |  Josh |  Josefina | Tyler  |
+| August | Josefina | Tyler  | Josh |
+| October | Tyler  | D (Developer) | Josefina |
+| November | D (Developer) | E (Designer)  | Josefina  |
+| January | E (Designer)  | Josh | D (Developer) |
+
 
 ## Carbon July Release
 
