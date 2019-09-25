@@ -1,10 +1,25 @@
-- Adoption blockers (**need documented examples**)
-  - DND file uploader
-  - Data table sticky header
+This list is in no particular order. It is a collection of future projects that we want/need to do. It can be used as a reference point for project planning, but is not necessarily a fully comprehensive list.
 
-### `Carbon website content audit and strategy, part 2`
+- [Adoption Blockers](#adoption-blockers)
+- [Carbon Website Strategy](#carbon-website-strategy)
+- [Elements](#elements)
+- [Charts Design Guidance](#charts-design-guidance) _(this should be done in October release)_
+- [AR/VR Design Guidance](#arvr-design-guidance) _(this should be done in October release)_
+- [Hacktoberfest](#hacktoberfest)
+- [Components)[#components]
+- [Website Search](#website-search)
+- [Tracking Status and Approval](#tracking-status-approval)
+- [Move Carbon Website to IKS](#move-carbon-website-to-iks)
 
-With initial audits in hand, moving in to phase 2:
+
+### `Adoption Blockers`
+- (**need documented examples**)
+- DND file uploader
+- Data table sticky header
+
+### `Carbon Website Strategy`
+
+#### Phase 2
 * Comparative analysis of other design systems. Outcome is a list of best practices as well as things to avoid.
 * Create standardized content templates of content needed (topics, images) for components and patterns.
 * IA further ideation and testing
@@ -14,11 +29,11 @@ With initial audits in hand, moving in to phase 2:
 
 * need more documentation on the website (need to define this)
 
-### `Charts on the website`
+### `Charts Design Guidance`
 
 * Does not have to be _coded_, but should provide existing design and guidance
 
-### `AR/VR design on the website`
+### `AR/VR Design Guidance`
 
 * Does not have to be _coded_, but should provide existing design and guidance
 
@@ -27,7 +42,7 @@ _deadline of 9/27_
 * Identify and label issues with `Hacktoberfest` label
 * Blog post/article talking about Carbon and Hacktoberfest (last years article https://medium.com/carbondesign/hacktoberfest-with-carbon-95c48943f586)
 
-### `Component work`
+### `Components`
 * Data table sticky header
 * Refined "on focus" behavior for side nav, and fix collapse state for sub-menu
 * Modals - minimum re-evaluate from design perspective
@@ -40,11 +55,11 @@ _deadline of 9/27_
 * Updated component display on the website (React, not vanilla)
 * "Specifying a date in some way" component - (deviate from existing Date Picker UX) Flatpickr alternative? Flatpickr risks? Web component approach? http://airbnb.io/react-dates/
 
-### `Website Search strategy`
+### `Website Search`
 * Need to determine a Search strategy for all websites (Carbon, Design Language, Brand, Research, AI etc)
 * Vince already has a working demo of a search, need to work with design for a design spec.
 
-### `Status/Approval for Prototypes/In Progress/Production-ready work`
+### `Tracking Status and Approval`
 * Define our terms - for Carbon core work (to parallel tiers of community work).
 * Add barriers to approval to showing things on the site, even when they're incomplete, and be clear about their use cases.
 * Clearer documentation around everything.
