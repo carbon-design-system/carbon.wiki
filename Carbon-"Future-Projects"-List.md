@@ -6,7 +6,7 @@ This list is in no particular order. It is a collection of future projects that 
 - [Charts Design Guidance](#charts-design-guidance) _(this should be done in October release)_
 - [AR/VR Design Guidance](#arvr-design-guidance) _(this should be done in October release)_
 - [Hacktoberfest](#hacktoberfest)
-- [Components)[#components]
+- [Components][#components]
 - [Website Search](#website-search)
 - [Tracking Status and Approval](#tracking-status-approval)
 - [Move Carbon Website to IKS](#move-carbon-website-to-iks)
