@@ -6,8 +6,8 @@ These are proposed release dates. For each release, there is a release lead and 
 | ---------- | ------------- | ------------- | ------------- |
 | July |  Josh |  Josefina | Tyler  |
 | August | Josefina | Tyler  | Josh |
-| October | Tyler  | D (Developer) | Josefina |
-| November | D (Developer) | E (Designer)  | Josefina  |
+| October | Tyler  | Abbey | Josefina |
+| November | Abbey | E (Designer)  | Josefina  |
 | January | E (Designer)  | Josh | D (Developer) |
 
 
