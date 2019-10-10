@@ -57,9 +57,8 @@ Release partners - [Tyler Tate](https://github.com/orgs/carbon-design-system/peo
 
 * 11/11 - Code freeze 
 * 11/11 to 11/15 - "Endgame" 
-* 11/14 - Release demo 
 * 11/18 - Production deploy
-* 11/20 - Publicly announce
+* 11/20 - Publicly announce & Release demo
 
 ## New Year Release
 
