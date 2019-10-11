@@ -1,5 +1,79 @@
 This list is in no particular order. It is a collection of future projects that we want/need to do. It can be used as a reference point for project planning, but is not necessarily a fully comprehensive list.
 
+## Component enhancements (cont.)
+
+<details>
+<summary>Outcomes</summary>
+
+* Push the design system forward by providing enhancements needed by the design system's customers
+</details>
+
+<details>
+<summary>Scope</summary>
+
+*Ready for dev:*
+
+- Low contrast notifications: (https://github.com/carbon-design-system/carbon/issues/4282)
+- File uploader bugs (https://github.com/carbon-design-system/carbon/issues/3587)
+- 40px search field (https://github.com/carbon-design-system/carbon/issues/3457)
+- Tooltip bugs: (https://github.com/carbon-design-system/carbon/issues/3208)
+- Copy button bugs (https://github.com/carbon-design-system/carbon/issues/3208)
+- Data table skeleton state (https://github.com/carbon-design-system/carbon/issues/3032)
+- Inline loading style updates (https://github.com/carbon-design-system/carbon/issues/3040)
+- New tab variation (https://github.com/carbon-design-system/carbon/issues/1329)
+- React Pagination nav (https://github.com/carbon-design-system/carbon/issues/2634)
+
+*Needs design work first:*
+
+- Modal (https://github.com/carbon-design-system/carbon/issues/2922)
+- Search functions: (https://github.com/carbon-design-system/carbon/issues/3513, https://github.com/carbon-design-system/carbon/issues/3489)
+- Progress bar (https://github.com/carbon-design-system/carbon/issues/3025)
+- Reusable floating menu (https://github.com/carbon-design-system/carbon/issues/1903)
+- Phone number field (https://github.com/carbon-design-system/carbon/issues/3948)
+- Data table style bugs (https://github.com/carbon-design-system/carbon/issues/3210)
+</details>
+
+## Community components/patterns (cont.)
+
+Defer until Carbon's mission is solidified.
+* Design system or component library?
+* Curated content or community-maintained content?
+* Guided experiences or broad coverage?
+
+<details>
+<summary>Outcomes</summary>
+
+* Enable community component/patterns discoverability and qualification
+</details>
+
+<details>
+<summary>Scope</summary>
+
+* To do
+</details>
+
+## Plex
+
+Defer until globalization effort.
+
+<details>
+<summary>Outcomes</summary>
+
+* To do
+</details>
+
+<details>
+<summary>Scope</summary>
+
+* Improve contribution documentation/guides
+* Add CI, make updates/new languages easier
+* Look for opportunities to refactor build pipeline with the goal of making contributions/updates easier
+* Variable fonts improvementsProper sub-setting
+  * Formal integration with sass styles/library
+  * Documentation and guidance around usage, cost, and benefits
+* Experimental CDN for design ecosystem/carbon sites hosted on IBM Cloud
+</details>
+
 - [Adoption Blockers](#adoption-blockers)
 - [Carbon Website Strategy](#carbon-website-strategy)
 - [Elements](#elements)
