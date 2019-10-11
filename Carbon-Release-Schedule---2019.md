@@ -7,7 +7,7 @@ These are proposed release dates. For each release, there is a release lead and 
 | July |  Josh |  Josefina | Tyler  |
 | August | Josefina | Tyler  | Josh |
 | October | Tyler  | Abbey | Josefina |
-| November | Abbey | E (Designer)  | Josefina  |
+| November | Abbey | Jillian  | Josefina  |
 | January | E (Designer)  | Josh | D (Developer) |
 
 
@@ -51,7 +51,7 @@ Release partners - [Josefina Mancilla](https://github.com/orgs/carbon-design-sys
 
 ## November Release
 
-Release lead - ???
+Release lead - [Abbey Hart](https://github.com/orgs/carbon-design-system/people/abbeyhrt)
 
 Release partners - [Tyler Tate](https://github.com/orgs/carbon-design-system/people/designertyler)
 
