@@ -1,38 +1,5 @@
 This list is in no particular order. It is a collection of future projects that we want/need to do. It can be used as a reference point for project planning, but is not necessarily a fully comprehensive list.
 
-## Component enhancements (cont.)
-
-<details>
-<summary>Outcomes</summary>
-
-* Push the design system forward by providing enhancements needed by the design system's customers
-</details>
-
-<details>
-<summary>Scope</summary>
-
-*Ready for dev:*
-
-- Low contrast notifications: (https://github.com/carbon-design-system/carbon/issues/4282)
-- File uploader bugs (https://github.com/carbon-design-system/carbon/issues/3587)
-- 40px search field (https://github.com/carbon-design-system/carbon/issues/3457)
-- Tooltip bugs: (https://github.com/carbon-design-system/carbon/issues/3208)
-- Copy button bugs (https://github.com/carbon-design-system/carbon/issues/3208)
-- Data table skeleton state (https://github.com/carbon-design-system/carbon/issues/3032)
-- Inline loading style updates (https://github.com/carbon-design-system/carbon/issues/3040)
-- New tab variation (https://github.com/carbon-design-system/carbon/issues/1329)
-- React Pagination nav (https://github.com/carbon-design-system/carbon/issues/2634)
-
-*Needs design work first:*
-
-- Modal (https://github.com/carbon-design-system/carbon/issues/2922)
-- Search functions: (https://github.com/carbon-design-system/carbon/issues/3513, https://github.com/carbon-design-system/carbon/issues/3489)
-- Progress bar (https://github.com/carbon-design-system/carbon/issues/3025)
-- Reusable floating menu (https://github.com/carbon-design-system/carbon/issues/1903)
-- Phone number field (https://github.com/carbon-design-system/carbon/issues/3948)
-- Data table style bugs (https://github.com/carbon-design-system/carbon/issues/3210)
-</details>
-
 ## Community components/patterns (cont.)
 
 Defer until Carbon's mission is solidified.
