@@ -1,6 +1,6 @@
 # Project teams
 
-Project teams for the November Release are defined in terms to define who is Accountable, Responsible, must be Consulted with, and who should stay Informed as projects kick off and move towards completion.
+Project teams for the November Release are defined in terms to define who is Accountable, Responsible, must be Consulted with, and who should stay Informed as projects kick off and move towards completion. By identifying and defining project stakeholders, each team is able to work in a manner most efficient to meet their project's outcomes.
 
 **Accountable** - The person responsible with seeing the project through to completion. In addition to item completion with the Responsible team members, the Accountable team member:
 
