@@ -4,7 +4,7 @@ Project teams for the November Release are defined in terms to define who is Acc
 
 **Accountable** - The person responsible with seeing the project through to completion. In addition to item completion with the Responsible team members, the Accountable team member:
 
-* Coordinates / delegates item definition with the Responsible team
+* Coordinates / delegates item definition with the Responsible team (e.g. could be creating a project board in GH or a project issue to track efforts)
 * Creates a private Slack channel for the project and invites those who are Responsible, Consulted, and Informed (unless requested otherwise)
 * Schedules project meetings as necessary (user research, playbacks, etc.)
 * (Optional) schedules project stand-ups (in person or virtual)
