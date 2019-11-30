@@ -62,9 +62,9 @@ Release partners - [Tyler Tate](https://github.com/orgs/carbon-design-system/peo
 
 ## New Year Release
 
-Release lead - ???
+Release lead - Josh
 
-Release partners - ???
+Release partners - Ale
 
 * 12/16 - Code freeze 
 * 12/16 to 12/20 - "Endgame" 
