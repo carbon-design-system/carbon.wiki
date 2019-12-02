@@ -1,5 +1,7 @@
 The Carbon Design System team follows a time-based release schedule based around our [endgame process](https://github.com/carbon-design-system/carbon/blob/master/docs/guides/endgame.md#about). Our goal is to provide frustration-free enhancements and bug fix-related releases on a regular schedule so that you can incorporate updating Carbon into your own release schedules and safely update between versions without fear of your project breaking.
 
+In general, this schedule means that you can expect a small `patch` update every week, and a moderate `minor` update every four to six weeks. For bigger changes, we'll use `major` releases and will communicate in advance when teams can expect this type of release to occur.
+
 To learn more about the different release types and channels, check out our [endgame guide](https://github.com/carbon-design-system/carbon/blob/master/docs/guides/endgame.md#releases).
 
 ## Schedule
