@@ -5,7 +5,7 @@ To learn more about the different release types and channels, check out our [end
 ## Schedule
 
 | Target date | Preview date | Version | Status |
-| ----------- | ------------ | ------- | ------ |
+| :---------- | :----------- | :------ | :----- |
 | November 11th, 2019 | November 6th, 2019 | [10.7.4](https://github.com/carbon-design-system/carbon/releases/tag/v10.7.4) | Stable |
 | November 19th, 2019 | November 11th, 2019 | 10.8.0 | Preview |
 | December 11th, 2019 | December 9th, 2019 | 10.8.1 | Nightly |
