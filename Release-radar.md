@@ -9,7 +9,8 @@ To learn more about the different release types and channels, check out our [end
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
 | November 11th, 2019 | November 6th, 2019 | [10.7.4](https://github.com/carbon-design-system/carbon/releases/tag/v10.7.4) | Stable |
-| December 11th, 2019 | November 11th, 2019 | 10.8.2 | Preview |
-| January 6th, 2020 | December 30th, 2019 | 10.9.0 | Nightly |
-| January 15th, 2020 | January 13th, 2020 | 10.9.1 | Unreleased |
-| January 22nd, 2020 | January 20th, 2020 | 10.9.2 | Unreleased |
+| November 19th, 2019 | November 13th, 2019 | 10.8.0 | Dropped |
+| December 17h, 2019 | December 11th, 2019 | 10.9.0 | Nightly |
+| January 6th, 2020 | December 30th, 2019 | 10.9.1 | Nightly |
+| January 15th, 2020 | January 13th, 2020 | 10.9.2 | Unreleased |
+| January 22nd, 2020 | January 20th, 2020 | 10.9.3 | Unreleased |
