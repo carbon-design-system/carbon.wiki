@@ -8,7 +8,7 @@ To learn more about the different release types and channels, check out our [end
 
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| January 15th, 2020 | January 13th, 2020 | 10.9.2 | Unreleased |
+| January ~15th~ 16th, 2020 | January ~13th~ 14th, 2020 | 10.9.2 | Unreleased |
 | January 22nd, 2020 | January 20th, 2020 | 10.9.3 | Unreleased |
 | February 4th, 2020 | January 28th, 2020 | 10.10.0 | Nightly |
 
