@@ -1,4 +1,4 @@
-Core team Objectives and Key Results (OKRs)
+**Core team Objectives and Key Results (OKRs)**
 
 Objectives define _what_ we seek to achieve; key results are _how_ these top-priority goals will be attained with specific, measurable actions within a set time frame.
 
@@ -12,11 +12,11 @@ Legend:
 
 # Team OKRs
 
-TBD
+TBD early February.
 
 # Squad OKRs
 
-TBD
+TBD when there are team OKRs for alignment.
 
 # Individual OKRs
 
@@ -43,13 +43,14 @@ TBD
 
 ## Matt Rosno
 
-### [Objective], as measured by:
+### Set 2020 and 2020Q1 top-line OKRs with the team, as measured by:
 
 | Status | Key result | Date |
 | --- | --- | --- |
-| ❌ | Key result | 2019Q1 |
-| 🚧 | Key result | 2019Q1 |
-| ✅ | Key result | 2019Q1 |
+| ❌ | Conduct 20 job map interviews with team participation | 01/20 - 02/20 |
+| ❌ | Gain team's preliminary agreement on the core functional job to be done, job map, and next steps to uncover customer needs | 01/20 - 02/20 |
+| ❌ | 3-day workshop with Invision DSM team and design, development, and OM participants from Cloud, Data and AI | 01/20 - 02/20 |
+| ❌ | Move OKRs to Notion or a place that allows aggregation and concurrent edits | 01/20 - 02/20 |
 
 # Template
 
@@ -59,6 +60,6 @@ TBD
 
 | Status | Key result | Date |
 | --- | --- | --- |
-| ❌ | Key result | 2019Q1 |
-| 🚧 | Key result | 2019Q1 |
-| ✅ | Key result | 2019Q1 |
+| ❌ | Key result | 2020Q1 |
+| 🚧 | Key result | 2020Q1 |
+| ✅ | Key result | 2020Q1 |
