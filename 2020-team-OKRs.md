@@ -47,11 +47,11 @@ TBD when there are team OKRs for alignment.
 
 | Status | Key result | Date |
 | --- | --- | --- |
-| ❌ | Conduct 20 job map interviews with team participation | 01/20 - 02/20 |
+| 🚧 | Conduct 20 job map interviews with team participation | 01/20 - 02/20 |
 | ❌ | Gain team's preliminary agreement on the core functional job to be done, job map, and next steps to uncover customer needs | 01/20 - 02/20 |
 | ❌ | 3-day workshop with Invision DSM team and design, development, and OM participants from Cloud, Data and AI | 01/20 - 02/20 |
 | ❌ | Move OKRs to Notion or a place that allows aggregation and concurrent edits | 01/20 - 02/20 |
-| ❌ | Gain executive stakeholders' preliminary agreement on the team's top-line OKRs for the year | 01/20 - 02/20 |
+| ❌ | Gain 3 executive stakeholders' preliminary agreement on the team's top-line OKRs for the year | 01/20 - 02/20 |
 
 # Template
 
