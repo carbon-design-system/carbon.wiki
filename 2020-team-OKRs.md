@@ -22,15 +22,14 @@ TBD when there are team OKRs for alignment.
 
 ## Matt Rosno
 
-### Set 2020 and 2020Q1 top-line OKRs with the team, as measured by:
+### Align the Carbon core team on 2020 priorities, as measured by:
 
-| Status | Key result | Date |
-| --- | --- | --- |
-| 🚧 | Conduct 20 job map interviews with team participation | 01/20 - 02/20 |
-| ❌ | Gain team's preliminary agreement on the core functional job to be done, job map, and next steps to uncover customer needs | 01/20 - 02/20 |
-| ❌ | 3-day workshop with Invision DSM team and design, development, and OM participants from Cloud, Data and AI | 01/20 - 02/20 |
-| ❌ | Move OKRs to Notion or a place that allows aggregation and concurrent edits | 01/20 - 02/20 |
-| ❌ | Gain 3 executive stakeholders' preliminary agreement on the team's top-line OKRs for the year | 01/20 - 02/20 |
+| Status | Key result | Progress | Date |
+| --- | --- | --- | --- |
+| ❌ | Publish findings from 3-day workshop with Invision DSM team and design, development, and OM participants from Cloud, Data and AI | 0 | 01/31/20 |
+| 🚧 | Conduct and synthesize 20 job map interviews with team participation | 0 |  02/15/20 |
+| ❌ | Gain team's preliminary agreement on the core functional job to be done, job map, and next steps to uncover customer needs | 0 | 02/15/20 |
+| ❌ | Gain 3 executive stakeholders' preliminary agreement on the team's top-line 2020 OKRs | 0 | 02/29/20 |
 
 # Template
 
