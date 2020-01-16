@@ -26,11 +26,11 @@ TBD when there are team OKRs for alignment.
 
 | Status | Key result | Progress | Date |
 | --- | --- | --- | --- |
-| ❌ | Publish findings from 3-day workshop with Invision DSM team and design, development, and OM participants from Cloud, Data and AI | 0 | 01/31/20 |
-| ❌ | Publish an audit of open GitHub issues to identify trends | 0 | 01/31/20 |
-| 🚧 | Conduct and synthesize 20 job map interviews with team participation | 0 |  02/15/20 |
-| ❌ | Gain team's preliminary agreement on Carbon's core functional job to be done, job map, and next steps to uncover customer needs | 0 | 02/15/20 |
-| ❌ | Gain 3 executive stakeholders' preliminary agreement on the team's top-line 2020 OKRs | 0 | 02/29/20 |
+| ❌ | Publish findings from 3-day workshop with Invision DSM team and design, development, and OM participants from Cloud, Data and AI | 0 | 01/01/20 - 01/31/20 |
+| ❌ | Publish an audit of open GitHub issues to identify trends | 0 | 01/01/20 - 01/31/20 |
+| 🚧 | Conduct and synthesize 20 job map interviews with team participation | 0 | 01/01/20 - 02/15/20 |
+| ❌ | Gain team's preliminary agreement on Carbon's core functional job to be done, job map, and next steps to uncover customer needs | 0 | 01/01/20 - 02/15/20 |
+| ❌ | Gain 3 executive stakeholders' preliminary agreement on the team's top-line 2020 OKRs | 0 | 01/01/20 - 02/29/20 |
 
 # Template
 
@@ -40,6 +40,6 @@ TBD when there are team OKRs for alignment.
 
 | Status | Key result | Progress | Date |
 | --- | --- | --- | --- |
-| ❌ | Key result | 0 | XX/XX/XXXX |
-| 🚧 | Key result | 0 | XX/XX/XXXX |
-| ✅ | Key result | 0 | XX/XX/XXXX |
+| ❌ | Key result | 0 | DD/MM/YY - DD/MM/YY |
+| 🚧 | Key result | 0 | DD/MM/YY - DD/MM/YY |
+| ✅ | Key result | 0 | DD/MM/YY - DD/MM/YY |
