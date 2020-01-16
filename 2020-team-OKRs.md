@@ -20,27 +20,6 @@ TBD when there are team OKRs for alignment.
 
 # Individual OKRs
 
-## Josh Black
-
-### Define and deliver an operational model for the System Squad, as measured by:
-
-| Status | Key result | Date |
-| --- | --- | --- |
-| 🚧 | A squad handbook that details processes and workflows for team members | 01/20 - 02/20 |
-| ❌ | A presentation going over how the squad will work | 01/20 - 02/20 |
-| 🚧 | Development team members consistently triage 10-15 issues / week | 01/20 - 02/20 |
-| 🚧 | The backlog has 25 bug issues prioritized | 01/20 - 02/20 |
-| ❌ | The squad has cleared all active proposals | 01/20 - 02/20 |
-
-### Have the Carbon System Squad adopt OKRs, as measured by:
-
-| Status | Key result | Date |
-| --- | --- | --- |
-| ❌ | A presentation on OKRs and how we can use them | 01/20 - 02/20 |
-| ❌ | 3-5 Squad-level OKRs, one OKR must be completed by end of February | 01/20 - 02/20 |
-| ❌ | 3-5 Personal OKRs per team member | 01/20 - 02/20 |
-| ❌ | Completion of February OKR and going through process of creating additional OKRs for squad and contributors | 01/20 - 02/20 |
-
 ## Matt Rosno
 
 ### Set 2020 and 2020Q1 top-line OKRs with the team, as measured by:
