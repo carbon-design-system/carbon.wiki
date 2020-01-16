@@ -59,8 +59,8 @@ TBD when there are team OKRs for alignment.
 
 ### [Objective], as measured by:
 
-| Status | Key result | Date |
-| --- | --- | --- |
-| ❌ | Key result | 2020Q1 |
-| 🚧 | Key result | 2020Q1 |
-| ✅ | Key result | 2020Q1 |
+| Status | Key result | Progress | Date |
+| --- | --- | --- | --- |
+| ❌ | Key result | 0 | XX/XX/XXXX |
+| 🚧 | Key result | 0 | XX/XX/XXXX |
+| ✅ | Key result | 0 | XX/XX/XXXX |
