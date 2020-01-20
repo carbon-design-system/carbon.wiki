@@ -10,6 +10,10 @@ To learn more about the different release types and channels, check out our [end
 | :---------- | :----------- | :------ | :----- |
 | January 27nd, 2020 | January 21st, 2020 | 10.9.3 | Unreleased |
 | February 3rd, 2020 | January 28th, 2020 | 10.10.0 | Nightly |
+| February 10th, 2020 | February 4th, 2020 | 10.10.1 | Unreleased |
+| February 17th, 2020 | February 11th, 2020 | 10.10.2 | Unreleased |
+| February 24th, 2020 | February 18th, 2020 | 10.10.3 | Unreleased |
+| March 2nd, 2020 | February 25th, 2020 | 10.11.0 | Unreleased |
 
 ## Previous releases
 
