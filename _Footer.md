@@ -1,1 +1,1 @@
-[[Home]] | [Open Projects](https://github.com/orgs/carbon-design-system/projects?query=is%3Aopen+sort%3Aupdated-desc)
+[[Home]] | [[Release radar]]
