@@ -1,5 +1,5 @@
 # Carbon Design System
 
-Find out what we're working on in [April 2020](https://github.com/carbon-design-system/carbon/issues/5733)
+[Changelog and roadmap](https://www.carbondesignsystem.com/updates/whats-new) - Read about the latest updates and learn more about what the team has planned for Carbon's future.
 
-View our full release schedule over at [[Release radar]]
+[[Release radar]] - View Carbon's full release schedule.
