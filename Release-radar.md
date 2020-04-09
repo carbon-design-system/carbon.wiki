@@ -5,11 +5,10 @@ In general, this schedule means that you can expect a small `patch` update every
 To learn more about the different release types and channels, check out our [endgame guide](https://github.com/carbon-design-system/carbon/blob/master/docs/guides/endgame.md#releases).
 
 ## Schedule
-
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| March 25th, 2020 | March 18th, 2020 | 10.10.3 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.10.3) |
-| April 8th, 2020 | March 31st, 2020 | 10.11.0 | [Prerelease](https://github.com/carbon-design-system/carbon/issues/5756) |
+
+| April 8th, 2020 | March 31st, 2020 | 10.11.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.11.0) |
 | April 14th, 2020 | April 8th, 2020 | 10.11.1 | Unreleased |
 | April 21st, 2020 | April 15th, 2020 | 10.11.2 | Unreleased |
 | April 28th, 2020 | April 22nd, 2020 | 10.11.3 | Unreleased |
@@ -19,6 +18,7 @@ To learn more about the different release types and channels, check out our [end
 
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
+| March 25th, 2020 | March 18th, 2020 | 10.10.3 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.10.3) |
 | March 17th, 2020 | March 10th, 2020 | 10.10.2 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.10.2) |
 | February 28th, 2020 |  | 10.10.1 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.10.1) |
 | February 27th, 2020 | January 28th, 2020 | 10.10.0 |[Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.10.0) |
