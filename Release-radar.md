@@ -9,6 +9,10 @@ To learn more about the different release types and channels, check out our [end
 | :---------- | :----------- | :------ | :----- |
 | April 2rd, 2020 | | 10.11.2 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.11.2) |
 | May 5th, 2020 | April 29th, 2020 | 10.12.0 | Nightly |
+| May 12th, 2020 | May 6th, 2020 | 10.12.1 | Unreleased |
+| May 19th, 2020 | May 13th, 2020 | 10.12.2 | Unreleased |
+| May 26th, 2020 | May 20th, 2020 | 10.12.3 | Unreleased |
+| June 2nd, 2020 | May 27th, 2020 | 10.13.0 | Unreleased |
 
 ## Previous releases
 
