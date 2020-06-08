@@ -7,13 +7,17 @@ To learn more about the different release types and channels, check out our [end
 ## Schedule
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| May 14th, 2020 | May 4th, 2020 | 10.12.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.11.2) |
-| June 4th, 2020 | June 2nd, 2020 | 10.13.0 | [Prerelease](https://github.com/carbon-design-system/carbon/issues/6186) |
+| June 4th, 2020 | June 2nd, 2020 | 10.13.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.13.0) |
+| June 16th, 2020 | June 11th, 2020 | 10.13.1 | Unreleased |
+| June 23rd, 2020 | June 18th, 2020 | 10.13.2 | Unreleased |
+| June 30th, 2020 | June 25th, 2020 | 10.13.3 | Unreleased |
+| July 7th, 2020 | July 2nd, 2020 | 10.14.0 | Unreleased |
 
 ## Previous releases
 
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
+| May 14th, 2020 | May 4th, 2020 | 10.12.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.12.0) |
 | April 2rd, 2020 | | 10.11.2 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.11.2) |
 | April 21st, 2020 | April 16th, 2020 | 10.11.1 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.11.1) |
 | April 8th, 2020 | March 31st, 2020 | 10.11.0 | [Unstable](https://github.com/carbon-design-system/carbon/issues/5756) |
