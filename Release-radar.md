@@ -8,7 +8,7 @@ To learn more about the different release types and channels, check out our [end
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
 | Aughust 6th, 2020 | July 29th, 2020 | 10.17.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.17.0) |
-| Aughust 20th, 2020 | August 17th, 2020 | 10.17.0 | Unreleased |
+| Aughust 20th, 2020 | August 17th, 2020 | 10.18.0 | Unreleased |
 
 ## Previous releases
 
