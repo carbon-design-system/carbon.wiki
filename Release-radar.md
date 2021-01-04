@@ -9,7 +9,7 @@ To learn more about the different release types and channels, check out our [end
 | :---------- | :----------- | :------ | :----- |
 | January 7th, 2021 | January 5th, 2021 | 10.26.0 | Unreleased |
 | January 21st, 2021 | January 18th, 2021 | 10.27.0 | Unreleased |
-| February 4th, 2021 | January 1st, 2021 | 10.28.0 | Unreleased |
+| February 4th, 2021 | February 1st, 2021 | 10.28.0 | Unreleased |
 
 ## Previous releases
 
