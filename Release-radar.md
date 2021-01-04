@@ -7,7 +7,7 @@ To learn more about the different release types and channels, check out our [end
 ## Schedule
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| December 10th, 2020 | December 7th, 2020 | 10.26.0 | Unreleased |
+| January 21st, 2021 | January 18th, 2021 | 10.26.0 | Unreleased |
 
 ## Previous releases
 
