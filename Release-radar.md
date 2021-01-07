@@ -7,7 +7,7 @@ To learn more about the different release types and channels, check out our [end
 ## Schedule
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| January 7th, 2021 | January 5th, 2021 | 10.26.0 | Unreleased |
+| January 7th, 2021 | January 5th, 2021 | 10.26.0 | [Release Candidate](https://github.com/carbon-design-system/carbon/issues/7501) |
 | January 21st, 2021 | January 18th, 2021 | 10.27.0 | Unreleased |
 | February 4th, 2021 | February 1st, 2021 | 10.28.0 | Unreleased |
 
