@@ -3,15 +3,16 @@ The Carbon Design System team follows a time-based release schedule. Every other
 ## Schedule
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| March 18th, 2021 | March 16th, 2021 | 10.31.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.31.0) |
-| April 1st, 2021 | March 30th, 2021 | 10.32.0 | Unreleased |
+| April 1st, 2021 | March 30th, 2021 | 10.32.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.32.0) |
 | April 15th, 2021 | April 13th, 2021 | 10.33.0 | Unreleased |
 | April 27th, 2021 | April 29th, 2021 | 10.33.0 | Unreleased |
+| May 11th, 2021 | May 13th, 2021 | 10.33.0 | Unreleased |
 
 ## Previous releases
 
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
+| March 18th, 2021 | March 16th, 2021 | 10.31.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.31.0) |
 | March 4th, 2021 | March 2nd, 2021 | 10.30.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.30.0) |
 | February 18th, 2021 | February 16th, 2021 | 10.29.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.29.0) |
 | February 4th, 2021 | February 1st, 2021 | 10.28.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.28.0) |
