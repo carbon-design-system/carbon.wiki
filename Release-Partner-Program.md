@@ -2,12 +2,12 @@
 
 **About the Program**
 
-The Release Partner Program provides an opportunity for product teams, PALs, framework authors, and Carbon to collaborate towards the 2021 release of the Carbon Design System. This lets us:
+The Release Partner Program provides an opportunity for product teams, PALs, framework authors, and Carbon to collaborate towards the v11 release of the Carbon Design System. This lets us:
 
 - Preview changes that the Carbon team is considering for feedback before making them widely available
-- Coordinate ecosystem changes in lock-step, packages and teams can release alongside the 2021 release
+- Coordinate ecosystem changes in lock-step, packages and teams can release alongside the v11 release
 
-This program will last **until the stable 2021 release** and is available to all teams interested in previewing changes, offering feedback, and participating in early releases as we near our GA date.
+This program will last **until the stable v11 release** and is available to all teams interested in previewing changes, offering feedback, and participating in early releases as we near our GA date.
 
 **How it works**
 
@@ -23,7 +23,7 @@ The team will follow this loop as it builds towards the alpha, beta, and release
 
 **Release Channels**
 
-To accompany the biweekly meetings, and to support previewing the 2021 release, the Carbon team will maintain a release channel dedicated to accessing the latest code for the 2021 release.
+To accompany the biweekly meetings, and to support previewing the v11 release, the Carbon team will maintain a release channel dedicated to accessing the latest code for the v11 release.
 
 This release channel will enable teams to download and use the release, along with distributing it in their own release process if they would like to expose it to consumers to try out. Support will be provided for APIs that we're committing to for a release, but teams should expect breaking changes in this release channel that don't follow semver.
 
