@@ -4,7 +4,7 @@ The Carbon Design System team follows a time-based release schedule. Every other
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
 | November 11th, 2021 | November 9th, 2021 | 10.48.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.48.0) |
-| November 25th, 2021 | November 23rd, 2021 | 10.49.0 | Unreleased |
+| November 30th, 2021 | December 2nd, 2021 | 10.49.0 | Unreleased |
 | December 9th, 2021 | December 7th, 2021 | 10.50.0 | Unreleased |
 
 ## Previous releases
