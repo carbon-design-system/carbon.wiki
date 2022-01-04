@@ -1,11 +1,14 @@
 The Carbon Design System team follows a time-based release schedule. Every other week, you can expect a `minor` release with changes to our packages. For hotfixes, you can expect a `patch` release between `minor` releases that address the bug.
 
 ## Schedule
+
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
 | December 9th, 2021 | December 7th, 2021 | 10.50.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.50.0) |
 | January 13th, 2022 | January 11th, 2022 | 10.51.0 | Unreleased |
 | January 27th, 2022 | January 25th, 2022 | 10.52.0 | Unreleased |
+| February 10th, 2022 | February 8th, 2022 | 10.53.0 | Unreleased |
+| February 24th, 2022 | February 22nd, 2022 | 10.54.0 | Unreleased |
 
 ## Previous releases
 
