@@ -7,6 +7,7 @@ The Carbon Design System team follows a time-based release schedule. Every other
 | February 24th, 2022 | February 22nd, 2022 | 10.54.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v10.54.0) |
 | March 10th, 2022 | March 8th, 2022 | 10.55.0 | Unreleased |
 | March 24th, 2022 | March 22nd, 2022 | 10.56.0 | Unreleased |
+| March 31st, 2022 | March 29th, 2022 | 11.0.0 | Unreleased |
 | April 7th, 2022 | April 5th, 2022 | 11.1.0 | Unreleased |
 
 ## Previous releases
