@@ -32,7 +32,7 @@ Component visual QA should be done to cover the following aspects:
 ### 5. Storybook
 - [ ] On grid
 - [ ] Names of component and variation demoed is spelled correctly
-- [ ] Knobs are as expected and functional
+- [ ] Controls are working as expected and functional
 - [ ] Default example demos usage intent 
 
 ### 6. Code 
