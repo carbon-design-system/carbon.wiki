@@ -7,3 +7,7 @@ Our roadmap is looking out the next 3-6 months covering Q2 and Q3 of 2022. The w
 The team that maintains the Carbon Design System sits neatly within the Design Program Office at IBM. The mission, as defined by our VP, Joni Saylor is as follows.
 
 `Empower and equip IBM teams to ship excellent user experiences, every time.`
+
+## OKRs
+
+To deliver on this mission
