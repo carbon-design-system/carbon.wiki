@@ -32,5 +32,45 @@ At a highest level, here are the three themes we are rallying around for the nex
 
 ## Roadmap
 
+Website
+
 - [ ] Update tutorial to use v11
-- 
+- [ ] Component Demo
+- [ ] Remove Fathom, head to Google Analytics
+- [ ] Color Token Page
+- [ ] Storybook Controls
+- [ ] Icon Library
+
+Figma
+
+- [ ] v11 Figma Kits
+
+v11 Education
+
+- [ ] Workshops
+- [ ] Office Hours
+- [ ] Medium Posts
+- [ ] FEDucation Mini-series
+- [ ] BU-specific presentations
+- [ ] Roadmap events
+- [ ] Typescript Exploration
+
+Infrastructure
+
+- [ ] Move deploy previews and website deploys off Vercel
+- [ ] Automated releases
+- [ ] Github Pages
+- [ ] Move badges off Vercel
+
+Reliability
+
+- [ ] Hit 100% coverage for Visual Regression Testing
+- [ ] Integration testing with Codesandbox and Codesandbox CLI
+- [ ] Convert codebase to use RTL
+- [ ] Hit 100% coverage from Accessibility Checker
+
+Feature Requests
+
+- [ ] Treeview
+- [ ] [Fluid Inputs](https://github.com/carbon-design-system/carbon/issues/5416)
+- [ ] Popover
