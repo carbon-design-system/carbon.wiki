@@ -24,8 +24,11 @@ To deliver on this mission, our _objective_, as defined by our General Manager o
 
 ## Themes
 
+At a highest level, here are the three themes we are rallying around for the next two quarters.
+
 - v11 leftovers
 - Infrastructure
 - Feature Requests
 
-## Roadmp
+## Roadmap
+
