@@ -14,13 +14,13 @@ The team that maintains the Carbon Design System sits neatly within the Design P
 
 To deliver on this mission, our _objective_, as defined by our General Manager of Design, Katrina Alcorn is `Pervasive Design Excellence`. Here are our _key results_ that will guide us to delivering on that objective.
 
-KR 1.1 - Focus on adoption - 80% of IBM Software offerings built with Carbon by end of 2022
-KR 2.1 - Focus on excellence - 75% of offerings on Carbon have reached level 3 of Carbon Standards**
-KR 3 - Focus on business impact
-KR 3.1 - Figma inserts increase 5% month over month
-KR 3.2 - Code downloads increase 5% month over month
-KR 3.3 - 75% of assets are contributed by PALs
-KR 3.4 - Total hours saved per offering averages 2000 hours
+- KR 1.1 - Focus on adoption - 80% of IBM Software offerings built with Carbon by end of 2022
+- KR 2.1 - Focus on excellence - 75% of offerings on Carbon have reached level 3 of Carbon Standards**
+- KR 3 - Focus on business impact
+- KR 3.1 - Figma inserts increase 5% month over month
+- KR 3.2 - Code downloads increase 5% month over month
+- KR 3.3 - 75% of assets are contributed by PALs
+- KR 3.4 - Total hours saved per offering averages 2000 hours
 
 ## Themes
 
