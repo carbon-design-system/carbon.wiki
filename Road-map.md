@@ -14,7 +14,7 @@ To deliver on this mission
 
 ## Themes
 
-Infrastructure 
+Infrastructure
 v11 leftovers
 Feature Requests
 
