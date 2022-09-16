@@ -1,4 +1,4 @@
-# Carbon Design System Roadmap Q4-Q1 2022
+# Carbon Design System Roadmap
 
 Our roadmap is looking out the next 3-6 months covering Q4 of 2022 and Q1 of 2023. The work-streams that you're about to read about were influenced in part by the developers and designers that work directly on our components as well and working with our Pattern Access Library (PAL) community to discover what components, features, and patterns need to be surfaced in the core Carbon components package. The fact that you are reading this probably means that you might even be one of those key stakeholders and for that, we thank you for helping us guide the direction of Carbon so we can serve you better.
 
@@ -20,16 +20,18 @@ To deliver on this mission, our _objective_, as defined by our General Manager o
 - KR 3.3 - 75% of assets are contributed by PALs
 - KR 3.4 - Total hours saved per offering averages 2000 hours
 
-Q4-2022
+# Q4-2022
+
 Looking ahead.
 
+# Q3-2022
 
-Q3-2022
 ## Themes
 
 Here are the things!
 
-Q2-2022
+# Q2-2022
+
 ## Themes
 
 At a highest level, here are the three themes we rallied around for Q2-2022.
