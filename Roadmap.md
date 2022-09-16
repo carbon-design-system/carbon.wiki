@@ -20,19 +20,19 @@ To deliver on this mission, our _objective_, as defined by our General Manager o
 - KR 3.3 - 75% of assets are contributed by PALs
 - KR 3.4 - Total hours saved per offering averages 2000 hours
 
-# Q4-2022
+## Q4-2022
 
 Looking ahead.
 
-# Q3-2022
+## Q3-2022
 
-## Themes
+### Themes
 
 Here are the things!
 
-# Q2-2022
+## Q2-2022
 
-## Themes
+### Themes
 
 At a highest level, here are the three themes we rallied around for Q2-2022.
 
@@ -40,7 +40,7 @@ At a highest level, here are the three themes we rallied around for Q2-2022.
 - Infrastructure
 - Feature Requests
 
-## Roadmap
+### Roadmap
 
 🌘, just getting started. 🌓, about halfway. 🌔, really close. 🚢 Shipped!
 
