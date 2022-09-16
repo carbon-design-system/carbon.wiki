@@ -1,8 +1,6 @@
-# Carbon Design System Roadmap Q2-Q3 2022
+# Carbon Design System Roadmap Q4-Q1 2022
 
-Our roadmap is looking out the next 3-6 months covering Q2 and Q3 of 2022. The work-streams that you're about to read about were influenced from a series of workshops dating back to 2021Q4 along with feedback from the Carbon Steering Committee and other PALs. The fact that you are reading this probably means that you might even be one of those key stakeholders and for that, we thank you for helping us guide the direction of Carbon so we can serve you better.
-
-If you are an IBMer, [checkout our Mural](https://app.mural.co/t/ibm14/m/ibm14/1649105740164/551a46a498eebc91e1d12d12a22ec87d1b9507d5?sender=sstrubberg), which was used to draft this wiki.
+Our roadmap is looking out the next 3-6 months covering Q4 of 2022 and Q1 of 2023. The work-streams that you're about to read about were influenced in part by the developers and designers that work directly on our components as well and working with our Pattern Access Library (PAL) community to discover what components, features, and patterns need to be surfaced in the core Carbon components package. The fact that you are reading this probably means that you might even be one of those key stakeholders and for that, we thank you for helping us guide the direction of Carbon so we can serve you better.
 
 ## Mission
 
@@ -22,9 +20,19 @@ To deliver on this mission, our _objective_, as defined by our General Manager o
 - KR 3.3 - 75% of assets are contributed by PALs
 - KR 3.4 - Total hours saved per offering averages 2000 hours
 
+Q4-2022
+Looking ahead.
+
+
+Q3-2022
 ## Themes
 
-At a highest level, here are the three themes we are rallying around for the next two quarters.
+Here are the things!
+
+Q2-2022
+## Themes
+
+At a highest level, here are the three themes we rallied around for Q2-2022.
 
 - v11 leftovers
 - Infrastructure
@@ -32,45 +40,14 @@ At a highest level, here are the three themes we are rallying around for the nex
 
 ## Roadmap
 
-Website
+🌘, just getting started. 🌓, about halfway. 🌔, really close. 🚢 Shipped!
 
-- [ ] Update tutorial to use v11
-- [ ] Component Demo
-- [ ] Remove Fathom, head to Google Analytics
-- [ ] Color Token Page
-- [ ] Storybook Controls
-- [ ] Icon Library
-
-Figma
-
-- [ ] v11 Figma Kits
-
-v11 Education
-
-- [ ] Workshops
-- [ ] Office Hours
-- [ ] Medium Posts
-- [ ] FEDucation Mini-series
-- [ ] BU-specific presentations
-- [ ] Roadmap events
-- [ ] Typescript Exploration
-
-Infrastructure
-
-- [ ] Move deploy previews and website deploys off Vercel
-- [ ] Automated releases
-- [ ] Github Pages
-- [ ] Move badges off Vercel
-
-Reliability
-
-- [ ] Hit 100% coverage for Visual Regression Testing
-- [ ] Integration testing with Codesandbox and Codesandbox CLI
-- [ ] Convert codebase to use RTL
-- [ ] Hit 100% coverage from Accessibility Checker
-
-Feature Requests
-
-- [ ] Treeview
-- [ ] [Fluid Inputs](https://github.com/carbon-design-system/carbon/issues/5416)
-- [ ] Popover
+- 🚢 Update tutorial to use v11
+- 🌘 Storybook Controls
+- 🌘 React Testing Library
+- 🚢 Icon Library fixes
+- 🚢 v11 Figma Kits released internally
+- 🚢 Carbon v11 Accessibility [post on Medium](https://medium.com/carbondesign/carbon-v11-accessibility-2f0344f74af6).
+- 🚢 100% coverage for Visual Regression Testing
+- 🚢 100% coverage for Accessibility Checker Testing
+- 🚢 Auto-alignment Popover
