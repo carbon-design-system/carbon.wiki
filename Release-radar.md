@@ -5,7 +5,7 @@ The Carbon Design System team follows a time-based release schedule. Every other
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
 | May 11, 2023 | May 9, 2023 | 11.29.0 | Unreleased |
-| May 25, 2023 | May 23, 2023 | 11.29.0 | Unreleased |
+| May 25, 2023 | May 23, 2023 | 11.30.0 | Unreleased |
 
 ## Previous releases
 
