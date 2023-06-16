@@ -1,4 +1,4 @@
-# Release Rotation
+# Sprint Planning Rotation
 
 | Slot | Lead     | 
 | ---- | -------- | 
