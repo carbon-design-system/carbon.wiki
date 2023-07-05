@@ -4,16 +4,19 @@ The Carbon Design System team follows a time-based release schedule. Every other
 
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| May 25, 2023 | May 23, 2023 | 11.30.0 | Unreleased |
-| June 6, 2023 | June 8, 2023 | 11.31.0 | Unreleased |
-| June 20, 2023 | June 22, 2023 | 11.32.0 | Unreleased |
 | July 6, 2023 | July 5, 2023 | 11.33.0 | Unreleased |
+| July 20, 2023 | July 18, 2023 | 11.34.0 | Unreleased |
+| Aug 3, 2023 | Aug 1, 2023 | 11.35.0 | Unreleased |
+| Aug 17, 2023 | Aug 15, 2023 | 11.36.0 | Unreleased |
 
 
 ## Previous releases
 
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
+| June 20, 2023 | June 22, 2023 | 11.32.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.32.0) |
+| June 6, 2023 | June 8, 2023 | 11.31.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.31.0) |
+| May 25, 2023 | May 23, 2023 | 11.30.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.30.0) |
 | May 11, 2023 | May 9, 2023 | 11.29.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.29.0) |
 | April 27, 2023 | April 25, 2023 | 11.28.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.28.0) |
 | April 13, 2023 | April 11, 2023 | 11.27.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.27.0) |
