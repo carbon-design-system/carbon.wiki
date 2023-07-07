@@ -3,8 +3,7 @@
 | Slot | Lead     | Sidekick |
 | ---- | -------- | -------- |
 | 1    | Gui      | TJ       |
-| 2    | TJ       | Francine   |
-| 3    | Francine | Taylor   |
-| 4    | Taylor   | Andrea   |
-| 5    | Andrea   | Alison   |
-| 6    | Alison   | Gui      |
+| 2    | TJ       | Taylor   |
+| 3    | Taylor   | Andrea   |
+| 4    | Andrea   | Alison   |
+| 5    | Alison   | Gui      |
