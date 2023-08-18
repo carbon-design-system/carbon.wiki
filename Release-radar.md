@@ -1,4 +1,6 @@
-The Carbon Design System team follows a time-based release schedule. Every other week, you can expect a `minor` release with changes to our packages. For hotfixes, you can expect a `patch` release between `minor` releases that address the bug.
+The Carbon Design System team follows a time-based release schedule. Every other week, you can expect a `minor` release with changes to our packages in the [active release phase](https://github.com/carbon-design-system/carbon/blob/main/docs/release-schedule.md#active). For hotfixes, you can expect a `patch` release between `minor` releases that address the bug.
+
+Package versions in the [maintenance release phase](https://github.com/carbon-design-system/carbon/blob/main/docs/release-schedule.md#maintenance), such as v10, are evaluated for release on the same schedule. If there is something to release, a new patch version will be published.
 
 ## Schedule
 
