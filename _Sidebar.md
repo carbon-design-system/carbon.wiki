@@ -2,3 +2,4 @@
 - [[Release radar]]
 - [[Roadmap]]
 - [[Commonly Asked Questions]]
+- [[Component Accessibility Guidelines]]
