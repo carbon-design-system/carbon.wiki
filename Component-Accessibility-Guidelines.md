@@ -1,4 +1,4 @@
-Examples and guidance for submitting [component accessibility deliverables](https://github.com/carbon/component-contribution-accessibility/issues/new?assignees=&labels=accessibility&projects=&template=COMPONENT_ACCESSIBILITY_DELIVERABLES.yml&title=%5BComponent+name%5D+component+%E2%80%93+accessibility+). To use the provided assets, view the guidelines on [figma](https://www.figma.com/file/PmSOwLS3ldpSQtUf4xlaLD/lo-fi-keyboard-interaction-visual?type=design&node-id=434-4103&t=kO1MZkuNTKMIAj0h-0).
+Examples and guidance for submitting [component accessibility deliverables](https://github.com/carbon-website/component-contribution-accessibility/issues/new?assignees=&labels=accessibility&projects=&template=COMPONENT_ACCESSIBILITY_DELIVERABLES.yml&title=%5BComponent+name%5D+component+%E2%80%93+accessibility+). To use the provided assets, view the guidelines on [figma](https://www.figma.com/file/PmSOwLS3ldpSQtUf4xlaLD/lo-fi-keyboard-interaction-visual?type=design&node-id=434-4103&t=kO1MZkuNTKMIAj0h-0).
 
 ## Keyboard interaction visual examples
 
