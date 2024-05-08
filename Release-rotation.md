@@ -1,9 +1,7 @@
 # Release Rotation
 
-| Slot | Lead     | Sidekick |
-| ---- | -------- | -------- |
-| 1    | Gui      | TJ       |
-| 2    | TJ       | Andrea   |
-| 3    | Andrea   | Alison   |
-| 4    | Alison   | Taylor   |
-| 5    | Taylor   | Gui      |
+| Slot | Lead     | Sidekick | Shadow |
+| ---- | -------- | -------- | ------  |
+| 1    | Gui      | Alison   | Gururaj & Nikhil |
+| 2    | Alison   | Taylor   | Preeti |
+| 3    | Taylor   | Gui      | Riddhi |
