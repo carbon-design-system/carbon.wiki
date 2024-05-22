@@ -8,8 +8,7 @@ Package versions in the [maintenance release phase](https://github.com/carbon-de
 | :---------- | :----------- | :------ | :----- |
 | June 5, 2024 | June 3, 2024 | 11.59.0 | Unreleased |
 | June 19, 2024 | June 17, 2024 | 11.60.0 | Unreleased |
-| June 19, 2024 | June 17, 2024 | 11.61.0 | Unreleased |
-| July 1, 2024 | July 3, 2024 | 11.62.0 | Unreleased |
+| July 1, 2024 | July 3, 2024 | 11.61.0 | Unreleased |
 
 
 ## Previous releases
