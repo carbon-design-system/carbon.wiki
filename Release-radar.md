@@ -6,16 +6,18 @@ Package versions in the [maintenance release phase](https://github.com/carbon-de
 
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| Aug 28, 2024 | Aug 26, 2024 | 11.65.0 | Unreleased |
-| Sept 11, 2024 | Sept 9, 2024 | 11.66.0 | Unreleased |
 | Sept 25, 2024 | Sept 23, 2024 | 11.67.0 | Unreleased |
 | Oct 9, 2024 | Oct 7, 2024 | 11.68.0 | Unreleased |
+| Oct 23, 2024 | Oct 21, 2024 | 11.69.0 | Unreleased |
+| Nov 6, 2024 | Nov 4, 2024 | 11.70.0 | Unreleased |
 
 
 ## Previous releases
 
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
+| Sept 11, 2024 | Sept 9, 2024 | 11.66.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.66.0) |
+| Aug 28, 2024 | Aug 26, 2024 | 11.65.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.65.0) |
 | Aug 14, 2024 | Aug 12, 2024 | 11.64.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.64.0) |
 | July 31, 2024 | July 29, 2024 | 11.63.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.63.0) |
 | July 17, 2024 | July 15, 2024 | 11.62.0 | [Stable](https://github.com/carbon-design-system/carbon/releases/tag/v11.62.0) |
