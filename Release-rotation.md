@@ -1,7 +1,11 @@
 # Release Rotation
 
-| Slot | Lead     | Sidekick | Shadow | Lieutenant shadow  | 
-| ---- | -------- | -------- | ------  | ---- |
-| 1    | Gui      | Alison   | Gururaj & Nikhil | Ari |
-| 2    | Alison   | Taylor   | Preeti | Anna & Andrew|
-| 3    | Taylor   | Gui      | Riddhi | Kenny |
+| Slot | Lead   | Sidekick | Shadow          |
+|------|--------|----------|-----------------|
+| 1    | Kenny  | Alison   | Nikhil          |
+| 2    | Alison | Ari      | Guru            |
+| 3    | Ari    | Taylor   | Preeti          |
+| 4    | Taylor | Andrew   | Riddhi          |
+| 5    | Andrew | Gui      | Nikhil          |
+| 6    | Gui    | Anna     | Guru            |
+| 7    | Anna   | Kenny    | Preeti & Riddhi |
