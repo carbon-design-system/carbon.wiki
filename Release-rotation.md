@@ -6,6 +6,5 @@
 | 2    | Alison | Ari      | Guru            |
 | 3    | Ari    | Taylor   | Preeti          |
 | 4    | Taylor | Andrew   | Riddhi          |
-| 5    | Andrew | Gui      | Nikhil          |
-| 6    | Gui    | Anna     | Heloise         |
+| 5    | Andrew | Anna      | Nikhil & Heloise         |
 | 7    | Anna   | Kenny    | Preeti & Riddhi |
