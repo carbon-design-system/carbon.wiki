@@ -2,9 +2,9 @@
 
 | Slot | Lead   | Sidekick | Shadow          |
 |------|--------|----------|-----------------|
-| 1    | Kenny  | Alison   | Nikhil          |
-| 2    | Alison | Ari      | Guru            |
-| 3    | Ari    | Taylor   | Preeti          |
-| 4    | Taylor | Andrew   | Riddhi          |
-| 5    | Andrew | Anna      | Nikhil & Heloise         |
-| 7    | Anna   | Kenny    | Preeti & Riddhi |
+| 1    | Kenny  | Alison   | Riddhi          |
+| 2    | Alison | Ari      | Riddhi          |
+| 3    | Ari    | Taylor   | Heloise         |
+| 4    | Taylor | Andrew   | Heloise         |
+| 5    | Andrew | Nikhil   | Guru            |
+| 6    | Nikhil | Kenny    | Mahmoud & Guru  |
