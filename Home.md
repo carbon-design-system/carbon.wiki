@@ -1,7 +1,5 @@
 # Carbon Design System
 
-[Changelog](https://www.carbondesignsystem.com/updates/whats-new) - Read about the latest updates from Carbon.
-
-[Roadmap](https://github.com/carbon-design-system/carbon/wiki/Roadmap) - Checkout what we've been working on where things are headed with Carbon.
-
 [[Release radar]] - View Carbon's full release schedule.
+
+Learn about our latest updates, our release history, and what the team has planned for Carbon’s future [on our website](https://carbondesignsystem.com/all-about-carbon/releases/).
