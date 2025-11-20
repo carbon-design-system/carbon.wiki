@@ -7,4 +7,6 @@
 | 3    | Guru     | 
 | 4    | Heloise  | 
 | 5    | Mahmoud  | 
+| 6    | Riddhi   | 
+| 7    | Sunny    | 
 
