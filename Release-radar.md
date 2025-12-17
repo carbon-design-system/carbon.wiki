@@ -7,7 +7,7 @@ Package versions in the [maintenance release phase](https://github.com/carbon-de
 | Target date | Preview date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
 | Dec 17, 2025 | Dec 15, 2025 | 11.98.0  | Unreleased |
-| Dec 31, 2025 | Dec 29, 2025 | 11.99.0  | Unreleased |
+| Jan 14, 2025 | Jan 12, 2025 | 11.99.0  | Unreleased |
 
 ## Previous releases
 
