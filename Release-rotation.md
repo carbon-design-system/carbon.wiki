@@ -2,12 +2,19 @@
 
 Slot | Lead | Sidekick|
 -- | -- | --|
-1 | Guru | Sunny|
-2 | Sunny | Riddhi|
-3 | Riddhi | Taylor|
-4 | Taylor | Andrew|
-5 | Andrew | Sangeetha|
-6 | Nandan | Heloise|
-7 | Heloise | Alison|
-8 | Alison | Mahmoud|
-9 | Mahmoud | Guru|
+1 | Andrew | Nandan|
+2 | Nandan | Mahmoud|
+3 | Mahmoud | Heloise|
+4 | Heloise | Sunny|
+5 | Sunny | Sangeetha|
+6 | Sangeetha | Taylor|
+7 | Taylor |Riddhi|
+8 | Riddhi | Andrew|
+
+
+
+
+
+
+
+
