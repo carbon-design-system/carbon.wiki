@@ -11,6 +11,8 @@ Slot | Lead | Sidekick|
 7 | Taylor |Riddhi|
 8 | Riddhi | Andrew|
 
+https://github.com/carbon-design-system/carbon/blob/main/docs/release.md
+
 
 
 
