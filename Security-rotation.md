@@ -1,4 +1,4 @@
-# Security focal rotation\
+# Security focal rotation
 
 View the [playbook](https://ibm.ent.box.com/notes/2190888812869) for more information.
 
