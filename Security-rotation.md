@@ -7,6 +7,6 @@ View the [playbook](https://ibm.ent.box.com/notes/2190888812869) for more inform
 | Nandan    | Riddhi    |
 | Riddhi    | Sangeetha |
 | Sangeetha | Mahmoud   |
-| Mahmoud   | Andrew    |
-| Andrew    | Heloise   |
+| Mahmoud   | Anna      |
+| Anna      | Heloise   |
 | Heloise   | Nandan    |
