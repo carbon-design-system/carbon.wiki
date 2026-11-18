@@ -2,8 +2,8 @@
 
 Slot | Lead | Sidekick|
 -- | -- | --|
-1 | Anna | Nandan|
-2 | Nandan | Mahmoud|
+1 | Anna | Ari |
+2 | Ari | Mahmoud|
 3 | Mahmoud | Heloise|
 4 | Heloise | Sangeetha|
 5 | Sangeetha | Kenny|
