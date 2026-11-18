@@ -4,9 +4,9 @@ View the [playbook](https://ibm.ent.box.com/notes/2190888812869) for more inform
 
 | Lead      | Sidekick  |
 | --------- | --------- |
-| Nandan    | Riddhi    |
+| Ari    | Riddhi    |
 | Riddhi    | Sangeetha |
 | Sangeetha | Mahmoud   |
 | Mahmoud   | Anna      |
 | Anna      | Heloise   |
-| Heloise   | Nandan    |
+| Heloise   | Ari    |
